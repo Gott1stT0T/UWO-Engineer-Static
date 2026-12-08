@@ -1,0 +1,218 @@
+<article class="lecture" id="l15">
+
+<p class="lead">这一讲开始“真正做题”：2D 粒子平衡。核心只有两条方程，但题目会通过<strong>连续缆绳、滑轮、弹簧</strong>把未知量藏起来。先画对 FBD，再决定用哪两个方程。</p>
+
+<h4 id="l15-1" data-toc="2D 粒子流程">2D 粒子流程 <span class="h4-en">Procedure</span></h4>
+
+<ol class="steps">
+  <li><strong>选粒子：</strong>把受力集中的节点 / 物体缩成一点；所有力共点。</li>
+  <li><strong>画 FBD：</strong>建立 x–y 轴；标出已知力的大小与方向；未知力用字母，方向可先假设。</li>
+  <li><strong>分解：</strong>把斜力写成 F<sub>x</sub> = F cos θ、F<sub>y</sub> = F sin θ，注意象限符号。</li>
+  <li><strong>列方程：</strong>ΣF<sub>x</sub> = 0、ΣF<sub>y</sub> = 0；最多两个未知量。</li>
+  <li><strong>解与检查：</strong>负号表示方向与假设相反；代回两个方程检查。</li>
+</ol>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">2D particle equilibrium</span>
+    <div class="eq">ΣF<sub>x</sub> = 0 <span class="op">,</span> ΣF<sub>y</sub> = 0</div>
+    <p>两个独立方程 → 最多两个未知量（大小或方向）。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Spring force</span>
+    <div class="eq">F = ks</div>
+    <p>s 是相对未伸长长度的变形量；拉伸为正、压缩为负。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Spring deformation</span>
+    <div class="eq">s = l − l<sub>0</sub></div>
+    <p>l 是当前长度，l<sub>0</sub> 是 unstretched length；不要把“当前长度”直接当成 s。</p>
+  </div>
+</div>
+
+<h4 id="l15-2" data-toc="连续缆绳与滑轮">连续缆绳与滑轮 <span class="h4-en">Cables &amp; pulleys</span></h4>
+
+<p>课程中假设缆绳<strong>重量可忽略、不可伸长</strong>；若缆绳跨过<strong>无摩擦、尺寸可忽略</strong>的滑轮，则整根缆绳张力相同。因此，滑轮两侧的张力大小相等，方向分别沿各自绳段。</p>
+
+<div class="callout tip">
+  <p><strong>65 lb 重物被 cable BCA 匀速提升：</strong>匀速 ⇒ 平衡。竖直段张力等于 65 lb；同一根缆绳跨过无摩擦滑轮，所以 BCA 各段张力都是 65 lb。若 C 点还连着 cable CD，再对 C 点画 FBD，用两个平衡方程求 CD 的张力与角度 θ。</p>
+</div>
+
+<h4 id="l15-3" data-toc="弹簧">弹簧 <span class="h4-en">Springs</span></h4>
+
+<p>线性弹簧的力与变形量成正比：<span class="eq-inline">F = ks</span>。k 是 stiffness（N/m 或 lb/ft）。弹簧既能拉也能压，所以力的方向要由“弹簧被拉长还是压短”决定，不能像缆绳那样默认只能拉。</p>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>悬挂质量的弹簧伸长</b><span class="tag">spring</span></div>
+  <div class="example-body">
+    <p>5 kg 的物体静止悬挂在 k = 400 N/m 的竖直弹簧下。求弹簧伸长量 s。</p>
+    <div class="eq">W = mg = 5 × 9.81 = 49.05 N</div>
+    <div class="eq">F = ks <span class="op">⇒</span> 49.05 = 400s <span class="op">⇒</span> s ≈ 0.123 m</div>
+    <p>弹簧对物体的力向上，大小 49.05 N；弹簧被拉长 0.123 m。若题目给的是“总长”，还要减去未伸长长度才是 s。</p>
+  </div>
+</div>
+
+<h4 id="l15-4" data-toc="典型题与易错点">典型题与易错点 <span class="h4-en">Typical problems</span></h4>
+
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>题型</th><th>关键动作</th><th>常见陷阱</th></tr></thead>
+    <tbody>
+      <tr><td>两根斜缆绳吊重物</td><td>对节点画 FBD；水平 / 竖直分解</td><td>角度从哪条轴量起；sin / cos 对调</td></tr>
+      <tr><td>连续缆绳跨滑轮</td><td>整根绳张力相等；两侧方向不同</td><td>把滑轮两侧张力当成不同；忘记滑轮尺寸</td></tr>
+      <tr><td>弹簧 + 缆绳</td><td>先由几何求弹簧长度，再算 s 与 F</td><td>把总长当 s；弹簧力方向画反</td></tr>
+      <tr><td>有摩擦 / 无摩擦</td><td>本题默认无摩擦；滑轮只改方向</td><td>把“无摩擦”误用到粗糙接触面</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="callout warn">
+  <p><strong>易错点：</strong>① 把质量 kg 直接当力；② 缆绳画成压力；③ 弹簧力方向不根据变形判断；④ 两个未知量却列了三个方程（其中一个是线性组合）；⑤ 负号不解释；⑥ 角度与三角函数不对应。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l16">
+
+<p class="lead">3D 粒子平衡的方程多了一个 ΣF<sub>z</sub> = 0，但流程与 2D 完全一样：把每个力写成 Cartesian vector，令三个分量分别为零。难点在几何：空间缆绳的方向必须由两点坐标求单位向量。</p>
+
+<h4 id="l16-1" data-toc="3D 粒子流程">3D 粒子流程 <span class="h4-en">Procedure</span></h4>
+
+<ol class="steps">
+  <li><strong>建坐标：</strong>选一个节点为原点，尽量让更多力沿坐标轴。</li>
+  <li><strong>写每个力：</strong>已知大小的力用 F u 表示；u 由两点坐标差求得。</li>
+  <li><strong>求和：</strong>ΣF<sub>x</sub>、ΣF<sub>y</sub>、ΣF<sub>z</sub> 分别等于零。</li>
+  <li><strong>解方程：</strong>最多三个未知量；可用代入法或矩阵。</li>
+  <li><strong>判断拉压：</strong>缆绳只能拉；撑杆可拉可压，负号表示实际方向与假设相反。</li>
+</ol>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">3D particle equilibrium</span>
+    <div class="eq">ΣF<sub>x</sub> = 0 <span class="op">,</span> ΣF<sub>y</sub> = 0 <span class="op">,</span> ΣF<sub>z</sub> = 0</div>
+    <p>三个独立方程 → 最多三个未知量。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Force along a line</span>
+    <div class="eq"><b>F</b> = F <span class="frac"><span><b>r</b><sub>AB</sub></span><span>|<b>r</b><sub>AB</sub>|</span></span></div>
+    <p>先求方向，再乘大小；不要漏掉坐标差。</p>
+  </div>
+</div>
+
+<h4 id="l16-2" data-toc="空间缆绳与撑杆">空间缆绳与撑杆 <span class="h4-en">Cables &amp; struts</span></h4>
+
+<p>空间缆绳的张力沿绳、背离节点；撑杆（strut）则可能受拉或受压，方向沿杆。若撑杆假设为受拉、解出负值，说明它实际受压。不要把撑杆的力默认画成“推”或“拉”，除非题目明确。</p>
+
+<div class="callout tip">
+  <p><strong>对称性可以省方程：</strong>三根相同的缆绳以 120° 方位角对称支撑一个节点时，水平分量互相抵消，只剩竖直方向。此时 3 个方程退化为 1 个：3T cos φ = W，其中 φ 是每根绳与竖直方向的夹角。</p>
+</div>
+
+<h4 id="l16-3" data-toc="例题">例题 <span class="h4-en">Worked example</span></h4>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>三根对称空间缆绳</b><span class="tag">3D equilibrium</span></div>
+  <div class="example-body">
+    <p>一个 100 N 的重物挂在 O 点，由三根相同的缆绳支撑。每根缆绳与竖直方向成 60°，方位角相隔 120°。求每根绳的张力 T。</p>
+    <p>每根绳的单位向量竖直分量为 cos 60° = 0.5。三根绳的竖直分量之和必须平衡重量：</p>
+    <div class="eq">3(T cos 60°) = 100 <span class="op">⇒</span> 1.5T = 100 <span class="op">⇒</span> T ≈ 66.7 N</div>
+    <p>水平分量两两相隔 120°、大小相等，矢量和为零，因此自动满足 ΣF<sub>x</sub> = ΣF<sub>y</sub> = 0。</p>
+    <details class="solution">
+      <summary>展开检查</summary>
+      <div class="sol-body">
+        <p>每根绳水平分量 T sin60 = 57.7 N。三个等大、方位角 120° 的矢量之和为零（对称）。竖直方向 3×33.35 = 100 N。结果合理：每根绳比 1/3 重量略大，因为它们倾斜。</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<h4 id="l16-4" data-toc="易错点">易错点 <span class="h4-en">Common mistakes</span></h4>
+
+<div class="callout warn">
+  <p>① 把 2D 的 2 个方程直接套到 3D；② 求单位向量时用错坐标差顺序；③ 忘记 z 分量；④ 把撑杆默认成只能受拉；⑤ 空间角度用平面角代替；⑥ 三个未知量却只有两个独立方程（几何退化）；⑦ 负号不解释。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l17">
+
+<p class="lead">2D 刚体平衡是考试的主力题型：三个方程、三个未知量，配合 FBD 求支座反力。关键不是解方程，而是<strong>选对矩心、把几何关系写对</strong>。</p>
+
+<h4 id="l17-1" data-toc="2D 刚体流程">2D 刚体流程 <span class="h4-en">Procedure</span></h4>
+
+<ol class="steps">
+  <li><strong>画 FBD：</strong>隔离刚体，画全部外荷载、自重、支座反力和反力偶；标尺寸。</li>
+  <li><strong>建坐标：</strong>选 x–y 轴，尽量与未知力方向一致。</li>
+  <li><strong>选矩心：</strong>优先选两个未知力的交点，让它们的矩为零。</li>
+  <li><strong>列方程：</strong>ΣF<sub>x</sub> = 0、ΣF<sub>y</sub> = 0、ΣM<sub>O</sub> = 0；按需要调整顺序。</li>
+  <li><strong>解与检查：</strong>代回未使用的方程，检查方向与数量级。</li>
+</ol>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Standard set</span>
+    <div class="eq">ΣF<sub>x</sub> = 0 <span class="op">,</span> ΣF<sub>y</sub> = 0 <span class="op">,</span> ΣM<sub>O</sub> = 0</div>
+    <p>O 可在刚体上或刚体外；选得巧可以少解联立方程。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Alternative set</span>
+    <div class="eq">ΣM<sub>O</sub> = 0 <span class="op">,</span> ΣM<sub>P</sub> = 0 <span class="op">,</span> ΣF<sub>x</sub> = 0</div>
+    <p>OP 不能垂直于 x 轴；不确定时用标准组。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Unknown count</span>
+    <div class="eq">2D rigid body: 3 independent equations</div>
+    <p>超过 3 个未知量通常超静定；少于 3 个可能约束不足。</p>
+  </div>
+</div>
+
+<h4 id="l17-2" data-toc="例题：简支梁">例题：简支梁 <span class="h4-en">Simply supported beam</span></h4>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>求 A、B 支座反力</b><span class="tag">rigid body</span></div>
+  <div class="example-body">
+    <p>6 m 长的梁，A 端为销支座，B 端为滚轮支座；距 A 2 m 处作用 10 kN 向下集中力。忽略梁自重，求 A<sub>x</sub>、A<sub>y</sub>、N<sub>B</sub>。</p>
+    <div class="eq">ΣM<sub>A</sub> = 0: N<sub>B</sub>(6) − 10(2) = 0 <span class="op">⇒</span> N<sub>B</sub> = 3.33 kN</div>
+    <div class="eq">ΣF<sub>y</sub> = 0: A<sub>y</sub> + 3.33 − 10 = 0 <span class="op">⇒</span> A<sub>y</sub> = 6.67 kN</div>
+    <div class="eq">ΣF<sub>x</sub> = 0: A<sub>x</sub> = 0</div>
+    <p>检查：对 B 点取矩，A<sub>y</sub>(6) − 10(4) = 40 − 40 = 0。三个未知量、三个方程，静定。</p>
+    <details class="solution">
+      <summary>为什么 N<sub>B</sub> 直接可得？</summary>
+      <div class="sol-body">
+        <p>对 A 取矩时，A<sub>x</sub>、A<sub>y</sub> 的力臂都为零，方程中只剩 N<sub>B</sub> 和 10 kN 的荷载。这就是“把矩心放在未知力交点”的价值。</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<h4 id="l17-3" data-toc="倾斜几何与弹簧">倾斜几何与弹簧 <span class="h4-en">Inclined geometry &amp; springs</span></h4>
+
+<p>遇到斜杆、套环、滚轮或弹簧时，几何关系往往比方程更难。建议先画一张“几何图”，标出所有长度、角度和变形前后位置，再把力画到 FBD 上。</p>
+
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>元素</th><th>反力 / 力</th><th>几何要点</th></tr></thead>
+    <tbody>
+      <tr><td>光滑套环沿斜杆滑动</td><td>垂直于导杆的单个 N</td><td>N 垂直于导杆，不是竖直。</td></tr>
+      <tr><td>滚轮在斜面上</td><td>垂直于斜面的 N</td><td>看支撑面倾角，不看销轴方向。</td></tr>
+      <tr><td>弹簧</td><td>沿弹簧轴线的 F = ks</td><td>先求当前长度，再减未伸长长度。</td></tr>
+      <tr><td>杆倾斜 θ</td><td>力臂含 sin / cos</td><td>用几何投影求垂直距离，不要用杆长直接乘。</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="callout tip">
+  <p><strong>含弹簧的刚体题：</strong>先假设一个小的位移 / 转角，写出弹簧长度的变化 s，再令弹簧力为 ks；同时用平衡方程把弹簧力与荷载联系起来。若题目给“原来水平 / 原来静止”，通常意味着初始弹簧力为零或已知。</p>
+</div>
+
+<h4 id="l17-4" data-toc="易错点">易错点 <span class="h4-en">Common mistakes</span></h4>
+
+<div class="callout warn">
+  <p>① 矩心选得不好，导致三个方程全耦合；② 力臂用斜杆长度而不是垂直距离；③ 滚轮 / 套环反力方向画错；④ 弹簧变形量用总长；⑤ 忘记固定端反力偶；⑥ 分布荷载直接当成集中力放在中点（三角形分布尤其错）；⑦ 解出负号后不说明方向。</p>
+</div>
+
+</article>
+
+<div class="unit-recap">
+  <h3>Unit 04 · 小结</h3>
+  <p>平衡分析的公式很少：粒子 2 / 3 个力方程，刚体 3 / 6 个方程。真正的区别在<strong>未知量计数</strong>与<strong>几何</strong>。做题时先数未知量，再选矩心，最后用未使用的方程检查。下一单元把“多个力 + 力偶”进一步压缩成一个等效力系。</p>
+</div>

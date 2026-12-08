@@ -1,0 +1,420 @@
+<article class="lecture" id="l08">
+
+<p class="lead">力矩度量力的<strong>转动效应</strong>。同一个小力，作用在更长的力臂上会产生更大的力矩；同一个力，改变矩心也会改变力矩。这一讲先把“点矩”和“轴矩”一次讲清。</p>
+
+<h4 id="l08-1" data-toc="力矩与力臂">力矩与力臂 <span class="h4-en">Moment &amp; moment arm</span></h4>
+
+<p>力 F 对点 O 的矩定义为 <span class="eq-inline"><b>M</b><sub>O</sub> = <b>r</b> × <b>F</b></span>，其中 <b>r</b> 是从 O 指向力的作用线上<strong>任意一点</strong>的位置矢量。大小可以写成：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Scalar magnitude</span>
+    <div class="eq">M<sub>O</sub> = Fd = Fr sin θ</div>
+    <p>d 是 O 到力作用线的<strong>垂直距离</strong>（moment arm），θ 是 r 与 F 的夹角。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Units</span>
+    <div class="eq">N·m <span class="op">(</span>或 lb·ft<span class="op">)</span></div>
+    <p>力矩单位是“力 × 长度”，不是 N/m；不要和分布荷载的 N/m 混淆。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Vector definition</span>
+    <div class="eq"><b>M</b><sub>O</sub> = <b>r</b> × <b>F</b></div>
+    <p>力矩是矢量：方向垂直于 r、F 所在平面，由右手定则确定；2D 中可用正负号表示逆 / 顺时针。</p>
+  </div>
+</div>
+
+<figure class="figure">
+  <svg class="fig-svg" viewBox="0 0 640 300" role="img" aria-label="力对点的矩、位置矢量与力臂">
+    <defs>
+      <marker id="m08a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent)"/></marker>
+      <marker id="m08o" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent-2)"/></marker>
+    </defs>
+    <circle cx="110" cy="220" r="4" class="accent-fill"/>
+    <text x="90" y="243" class="label">O</text>
+    <line x1="110" y1="220" x2="320" y2="100" class="accent mid" marker-end="url(#m08a)"/>
+    <text x="196" y="148" class="label-accent">r</text>
+    <line x1="240" y1="82" x2="480" y2="222" class="orange bold" marker-end="url(#m08o)"/>
+    <text x="444" y="208" class="label-orange">F</text>
+    <circle cx="320" cy="100" r="3.5" class="orange-fill"/>
+    <text x="328" y="92" class="label-sm">作用点</text>
+    <line x1="110" y1="220" x2="386" y2="220" class="guide"/>
+    <line x1="320" y1="100" x2="320" y2="220" class="teal mid dash"/>
+    <text x="326" y="170" class="label" fill="var(--accent-3)">d = r sin θ</text>
+    <path d="M 155 204 A 54 54 0 0 0 150 184" class="accent thin" fill="none"/>
+    <text x="158" y="196" class="label-accent">θ</text>
+    <path d="M 214 128 A 105 105 0 0 1 260 148" class="orange thin" fill="none"/>
+    <text x="248" y="138" class="label-orange">M</text>
+    <text x="430" y="264" class="label-sm">|M| = Fd = Fr sin θ</text>
+    <text x="430" y="282" class="label-sm">方向 ⊥ 纸面</text>
+  </svg>
+  <figcaption>r 可以取 O 到力的作用线上的任意一点，因为 d = r sin θ 不变；但 r 必须从矩心出发，方向不能反。</figcaption>
+</figure>
+
+<h4 id="l08-2" data-toc="3D 点矩计算">3D 点矩计算 <span class="h4-en">Moment in 3D</span></h4>
+
+<p>把 r、F 写成 Cartesian vector，用叉积行列式展开：</p>
+
+<div class="formula wide">
+  <span class="f-label">Moment determinant</span>
+  <div class="eq"><b>r</b> × <b>F</b> = <span style="display:inline-grid;grid-template-columns:repeat(3,auto);gap:.12em .55em;border-left:1px solid currentColor;border-right:1px solid currentColor;padding:.18em .55em;font-size:.78em;text-align:center;vertical-align:middle;"><span><b>i</b></span><span><b>j</b></span><span><b>k</b></span><span>r<sub>x</sub></span><span>r<sub>y</sub></span><span>r<sub>z</sub></span><span>F<sub>x</sub></span><span>F<sub>y</sub></span><span>F<sub>z</sub></span></span></div>
+  <div class="eq">= (r<sub>y</sub>F<sub>z</sub> − r<sub>z</sub>F<sub>y</sub>)<b>i</b> − (r<sub>x</sub>F<sub>z</sub> − r<sub>z</sub>F<sub>x</sub>)<b>j</b> + (r<sub>x</sub>F<sub>y</sub> − r<sub>y</sub>F<sub>x</sub>)<b>k</b></div>
+  <p>注意 <b>r</b> × <b>F</b> ≠ <b>F</b> × <b>r</b>。顺序反了，力矩方向也反。</p>
+</div>
+
+<h4 id="l08-3" data-toc="力对轴的矩">力对轴的矩 <span class="h4-en">Moment about an axis</span></h4>
+
+<p>有时只关心力矩沿某根轴 aa′ 的分量。做法是：先对轴上任一点 O 求 <b>M</b><sub>O</sub>，再点乘轴的单位向量 <b>u</b><sub>a</sub>：</p>
+
+<ol class="steps">
+  <li><strong>选点 O：</strong>O 必须在轴 aa′ 上，选坐标最方便的点。</li>
+  <li><strong>求点矩：</strong><b>M</b><sub>O</sub> = <b>r</b> × <b>F</b>，r 从 O 指向力的作用线上任意一点。</li>
+  <li><strong>投影到轴：</strong>M<sub>a</sub> = <b>u</b><sub>a</sub> · <b>M</b><sub>O</sub> = <b>u</b><sub>a</sub> · (<b>r</b> × <b>F</b>)。</li>
+  <li><strong>解释符号：</strong>M<sub>a</sub> 为正表示与 u<sub>a</sub> 同向，为负表示反向；矢量形式为 <b>M</b><sub>a</sub> = M<sub>a</sub><b>u</b><sub>a</sub>。</li>
+</ol>
+
+<div class="formula wide">
+  <span class="f-label">Triple scalar product</span>
+  <div class="eq">M<sub>a</sub> = <span style="display:inline-grid;grid-template-columns:repeat(3,auto);gap:.12em .55em;border-left:1px solid currentColor;border-right:1px solid currentColor;padding:.18em .55em;font-size:.78em;text-align:center;vertical-align:middle;"><span>u<sub>ax</sub></span><span>u<sub>ay</sub></span><span>u<sub>az</sub></span><span>r<sub>x</sub></span><span>r<sub>y</sub></span><span>r<sub>z</sub></span><span>F<sub>x</sub></span><span>F<sub>y</sub></span><span>F<sub>z</sub></span></span></div>
+  <p>三行分别是轴方向、位置矢量、力。结果是一个带符号的标量，不是矢量。</p>
+</div>
+
+<h4 id="l08-4" data-toc="例题与易错点">例题与易错点 <span class="h4-en">Worked example</span></h4>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>点矩与轴矩</b><span class="tag">r × F</span></div>
+  <div class="example-body">
+    <p>在 O 点建立坐标，力 F = 3j + 4k N 作用在 r = 2i m 处。求对 O 的矩，以及沿 z 轴的矩。</p>
+    <div class="eq"><b>M</b><sub>O</sub> = (2<b>i</b>) × (3<b>j</b> + 4<b>k</b>) = 6<b>k</b> − 8<b>j</b> = −8<b>j</b> + 6<b>k</b> N·m</div>
+    <div class="eq">|M<sub>O</sub>| = √(8<sup>2</sup> + 6<sup>2</sup>) = 10 N·m</div>
+    <div class="eq">M<sub>z</sub> = <b>k</b> · <b>M</b><sub>O</sub> = 6 N·m</div>
+    <p>沿 y 轴的矩为 −8 N·m，负号表示与 +y 反向。若轴方向取 −k，则 M<sub>a</sub> = −6 N·m。</p>
+    <details class="solution">
+      <summary>展开行列式</summary>
+      <div class="sol-body">
+        <p>r×F = (0·4 − 0·3)i − (2·4 − 0·0)j + (2·3 − 0·0)k = 0i − 8j + 6k。大小 √(64+36)=10。点矩是矢量；轴矩是它在某方向上的投影，是标量。</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="callout warn">
+  <p><strong>易错点：</strong>① r 没有从矩心出发；② 把 r 的长度直接乘 F，忘了 sin θ；③ 力矩单位写成 N/m；④ 点矩与轴矩混淆（一个是矢量，一个是投影标量）；⑤ 叉积顺序反了；⑥ 轴矩的 r 取了不在轴上的点。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l09">
+
+<p class="lead">2D 力矩可以完全用标量处理：<strong>M = Fd</strong>，逆时针为正、顺时针为负。Varignon 定理让你把斜力拆成两个垂直分量，分别算矩再相加，避免找斜线的垂直距离。</p>
+
+<h4 id="l09-1" data-toc="2D 力矩与符号">2D 力矩与符号 <span class="h4-en">Scalar moment</span></h4>
+
+<p>在 x–y 平面内，力对点 O 的矩只有一个方向（垂直纸面），因此可以用带符号的标量表示：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Magnitude</span>
+    <div class="eq">M<sub>O</sub> = Fd</div>
+    <p>d 是 O 到力作用线的垂直距离，不是沿杆的长度。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Sign convention</span>
+    <div class="eq">CCW + <span class="op">,</span> CW −</div>
+    <p>本课程约定：逆时针（counterclockwise）为正。最终负号表示实际转动为顺时针。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Resultant moment</span>
+    <div class="eq">(M<sub>R</sub>)<sub>O</sub> = ΣFd = Σ(r × F)</div>
+    <p>多个力对同一点的矩可以直接代数相加，因为 2D 中它们共线（都垂直纸面）。</p>
+  </div>
+</div>
+
+<div class="callout tip">
+  <p><strong>什么时候 M = 0？</strong>力的作用线通过矩心时 d = 0。选矩心时优先选“最多未知力通过的点”，可以一次消掉多个未知量。</p>
+</div>
+
+<h4 id="l09-2" data-toc="Varignon 定理">Varignon 定理 <span class="h4-en">Principle of moments</span></h4>
+
+<p>一个力对某点的矩，等于它的各个分量对同一点的矩之和。这就是 <strong>Varignon's theorem / principle of moments</strong>：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Vector statement</span>
+    <div class="eq"><b>M</b><sub>O</sub> = <b>r</b> × <b>F</b><sub>1</sub> + <b>r</b> × <b>F</b><sub>2</sub> = <b>r</b> × (<b>F</b><sub>1</sub> + <b>F</b><sub>2</sub>)</div>
+    <p>分解不改变总矩，因为叉积对加法满足分配律。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">2D scalar form</span>
+    <div class="eq">M<sub>O</sub> = F<sub>y</sub>a − F<sub>x</sub>b</div>
+    <p>a、b 分别是 O 到 F<sub>y</sub>、F<sub>x</sub> 作用线的垂直距离；符号由转动方向决定。</p>
+  </div>
+</div>
+
+<figure class="figure">
+  <svg class="fig-svg" viewBox="0 0 640 300" role="img" aria-label="Varignon 定理：斜力的两个分量分别产生力矩">
+    <defs>
+      <marker id="m09a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent)"/></marker>
+      <marker id="m09o" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent-2)"/></marker>
+      <marker id="m09t" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="var(--accent-3)"/></marker>
+    </defs>
+    <circle cx="110" cy="240" r="4" class="accent-fill"/>
+    <text x="90" y="262" class="label">O</text>
+    <line x1="110" y1="240" x2="310" y2="100" class="accent bold" marker-end="url(#m09a)"/>
+    <text x="268" y="112" class="label-accent">F</text>
+    <line x1="110" y1="240" x2="310" y2="240" class="guide"/>
+    <line x1="310" y1="240" x2="310" y2="100" class="guide"/>
+    <text x="196" y="258" class="label-sm">a</text>
+    <text x="318" y="178" class="label-sm">b</text>
+    <line x1="310" y1="100" x2="420" y2="100" class="orange mid" marker-end="url(#m09o)"/>
+    <line x1="310" y1="100" x2="310" y2="22" class="orange mid" marker-end="url(#m09o)"/>
+    <text x="360" y="92" class="label-orange">F_x</text>
+    <text x="318" y="44" class="label-orange">F_y</text>
+    <path d="M 150 220 A 58 58 0 0 1 144 200" class="accent thin" fill="none"/>
+    <text x="152" y="214" class="label-accent">θ</text>
+    <text x="430" y="110" class="label-sm">M_O = F_y·a − F_x·b</text>
+    <text x="430" y="132" class="label-sm">（按逆时针为正）</text>
+    <text x="430" y="166" class="label-sm">也可以直接 M_O = F·d</text>
+  </svg>
+  <figcaption>把斜力拆成水平、竖直分量后，分别找它们到 O 的垂直距离。分量的符号要根据它使物体逆 / 顺时针转来判断。</figcaption>
+</figure>
+
+<h4 id="l09-3" data-toc="2D 力矩流程">2D 力矩流程 <span class="h4-en">Procedure</span></h4>
+
+<ol class="steps">
+  <li><strong>定矩心 O：</strong>通常选未知力的交点、铰链或固定端。</li>
+  <li><strong>定正方向：</strong>约定逆时针为正；在图上画一个弧形箭头。</li>
+  <li><strong>分解斜力：</strong>在作用点画 F<sub>x</sub>、F<sub>y</sub>，分别找垂直距离。</li>
+  <li><strong>逐项写矩：</strong>每个分量用 F×d，按转动方向加正负号。</li>
+  <li><strong>求和：</strong>(M<sub>R</sub>)<sub>O</sub> = ΣM；若需要合力位置，再用 d = M/F。</li>
+</ol>
+
+<h4 id="l09-4" data-toc="例题">例题 <span class="h4-en">Worked example</span></h4>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>用分量求 2D 力矩</b><span class="tag">Varignon</span></div>
+  <div class="example-body">
+    <p>F = 100 N，与水平成 60°，作用点相对 O 的坐标为 (2, 1) m。求 F 对 O 的矩。</p>
+    <div class="eq">F<sub>x</sub> = 100 cos 60° = 50 N <span class="op">,</span> F<sub>y</sub> = 100 sin 60° = 86.6 N</div>
+    <div class="eq">M<sub>O</sub> = F<sub>y</sub>(2) − F<sub>x</sub>(1) = 86.6(2) − 50(1) = 123.2 N·m</div>
+    <p>结果为正，表示逆时针转动。若直接求垂直距离 d，则 d = |M<sub>O</sub>|/F = 123.2/100 = 1.232 m；两种方法应一致。</p>
+    <details class="solution">
+      <summary>展开符号判断</summary>
+      <div class="sol-body">
+        <p>F<sub>y</sub> 作用在 O 右侧 2 m 处，向上推，使物体逆时针转，矩为 +F<sub>y</sub>·2。F<sub>x</sub> 作用在 O 上方 1 m 处，向右推，使物体顺时针转，矩为 −F<sub>x</sub>·1。所以 M<sub>O</sub> = 2F<sub>y</sub> − 1F<sub>x</sub>。</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="callout warn">
+  <p><strong>易错点：</strong>① 用沿杆长度代替垂直距离；② 斜力不分解，直接乘作用点到矩心的直线距离；③ 符号与“上 / 下”直接绑定，而不是看转动方向；④ 几个力对<strong>不同点</strong>的矩相加；⑤ 把 2D 力矩写成矢量却只写大小。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l10">
+
+<p class="lead">力偶（couple）是“<strong>净力为零，但净力矩不为零</strong>”的最简单系统：两个等大、反向、平行的力。它不能使物体平移，却能使物体转动。</p>
+
+<h4 id="l10-1" data-toc="力偶的定义">力偶的定义 <span class="h4-en">What is a couple?</span></h4>
+
+<p>两个力满足以下三个条件时构成 couple：大小相等、方向相反、作用线平行，且相距 d。它们的合力为零，但对任意点的合力矩都等于 <strong>Fd</strong>。</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Couple moment magnitude</span>
+    <div class="eq">M = Fd</div>
+    <p>d 是两个力作用线之间的<strong>垂直距离</strong>，不是两个作用点之间的任意距离。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Vector form</span>
+    <div class="eq"><b>M</b> = <b>r</b> × <b>F</b></div>
+    <p>r 从 −F 的作用线上任一点指向 +F 的作用线上任一点；方向由右手定则。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Net force</span>
+    <div class="eq">ΣF = <b>F</b> + (−<b>F</b>) = <b>0</b></div>
+    <p>力偶不产生平移趋势；它只产生转动趋势。</p>
+  </div>
+</div>
+
+<figure class="figure">
+  <svg class="fig-svg" viewBox="0 0 640 300" role="img" aria-label="力偶：两个等大反向平行力与力偶矩">
+    <defs>
+      <marker id="m10a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent)"/></marker>
+      <marker id="m10o" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent-2)"/></marker>
+    </defs>
+    <line x1="150" y1="230" x2="430" y2="230" class="ink thin"/>
+    <line x1="150" y1="230" x2="150" y2="90" class="orange bold" marker-end="url(#m10o)"/>
+    <line x1="430" y1="230" x2="430" y2="90" class="accent bold" marker-end="url(#m10a)"/>
+    <text x="136" y="83" class="label-orange">F</text>
+    <text x="436" y="83" class="label-accent">−F</text>
+    <line x1="150" y1="190" x2="430" y2="190" class="guide"/>
+    <line x1="150" y1="190" x2="150" y2="175" class="teal thin"/>
+    <line x1="430" y1="190" x2="430" y2="175" class="teal thin"/>
+    <text x="282" y="180" class="label" fill="var(--accent-3)">d</text>
+    <path d="M 260 120 A 55 55 0 1 0 320 120" class="accent thin" fill="none"/>
+    <path d="M 320 120 L 312 112 M 320 120 L 330 116" class="accent thin" fill="none"/>
+    <text x="278" y="103" class="label-accent">M = Fd</text>
+    <text x="470" y="150" class="label-sm">ΣF = 0</text>
+    <text x="470" y="170" class="label-sm">ΣM = Fd</text>
+    <text x="470" y="190" class="label-sm">free vector</text>
+  </svg>
+  <figcaption>力偶的净力为零，但两个力对任意点产生的矩相加都等于 Fd；因此力偶矩可以在刚体上任意平移。</figcaption>
+</figure>
+
+<h4 id="l10-2" data-toc="力偶矩是自由矢量">力偶矩是自由矢量 <span class="h4-en">Free vector</span></h4>
+
+<p>力偶对某点 O 的矩为：</p>
+
+<div class="formula wide">
+  <div class="eq"><b>M</b><sub>O</sub> = <b>r</b><sub>A</sub> × (−<b>F</b>) + <b>r</b><sub>B</sub> × <b>F</b> = (<b>r</b><sub>B</sub> − <b>r</b><sub>A</sub>) × <b>F</b> = <b>r</b> × <b>F</b></div>
+  <p>r<sub>A</sub>、r<sub>B</sub> 是两作用点相对 O 的位置；r 是两作用线之间的相对位置。结果与 O 无关，所以 <strong>couple moment 是 free vector</strong>：可以移到刚体上任意点，外效应不变。</p>
+</div>
+
+<p>这也解释了力偶与“力对点的矩”的区别：力对点的矩依赖矩心；力偶矩不依赖矩心，只依赖两个力之间的相对位置。两个力偶若产生相同的矩，且在同一平面或平行平面内，就称为 <strong>equivalent couples</strong>——力的大小、距离可以不同，只要乘积 Fd 相同。</p>
+
+<h4 id="l10-3" data-toc="力偶系合成">力偶系合成 <span class="h4-en">Resultant couple</span></h4>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">2D / scalar</span>
+    <div class="eq">M<sub>R</sub> = M<sub>1</sub> + M<sub>2</sub> + …</div>
+    <p>逆时针为正、顺时针为负；代数相加。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">3D / vector</span>
+    <div class="eq"><b>M</b><sub>R</sub> = Σ(<b>r</b> × <b>F</b>)</div>
+    <p>力偶矩是自由矢量，可以平移到同一点后按矢量相加。</p>
+  </div>
+</div>
+
+<h4 id="l10-4" data-toc="例题与易错点">例题与易错点 <span class="h4-en">Worked example</span></h4>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>两个力偶的合成</b><span class="tag">couple</span></div>
+  <div class="example-body">
+    <p>一个力偶由 80 N 的两个反向力组成，作用线间距 0.5 m；另一个力偶为 120 N，间距 0.2 m，两者都使物体逆时针转。求合力偶矩。</p>
+    <div class="eq">M<sub>1</sub> = 80 × 0.5 = 40 N·m <span class="op">,</span> M<sub>2</sub> = 120 × 0.2 = 24 N·m</div>
+    <div class="eq">M<sub>R</sub> = 40 + 24 = 64 N·m <span class="op">(</span>逆时针<span class="op">)</span></div>
+    <p>若第二个力偶为顺时针，则 M<sub>R</sub> = 40 − 24 = 16 N·m（逆时针）。</p>
+    <details class="solution">
+      <summary>为什么不用管作用点？</summary>
+      <div class="sol-body">
+        <p>因为每个力偶的合力为零，对任意点的矩都等于 Fd。所以两个力偶可以在刚体上任意平移，直接按自由矢量相加，不必知道它们的绝对位置。</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="callout warn">
+  <p><strong>易错点：</strong>① 把力偶当成一个力；② 用两作用点之间的距离而不是两作用线的垂直距离；③ 认为力偶矩依赖矩心；④ 两个力偶方向相反时忘记取负；⑤ 3D 中把力偶矩当滑动矢量（它是自由矢量）；⑥ 单位写成 N。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l11">
+
+<p class="lead">平衡方程是整门课的主干：<strong>粒子只有力平衡，刚体还有力矩平衡</strong>。这一讲先把方程形式和未知量计数建立起来，下一单元再练 FBD。</p>
+
+<h4 id="l11-1" data-toc="粒子平衡">粒子平衡 <span class="h4-en">Particle equilibrium</span></h4>
+
+<p>粒子（或所有力共点的情况）处于静止或匀速运动时，合力为零：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">2D particle</span>
+    <div class="eq">ΣF<sub>x</sub> = 0 <span class="op">,</span> ΣF<sub>y</sub> = 0</div>
+    <p>最多解 2 个未知量（通常是两个力的大小或方向）。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">3D particle</span>
+    <div class="eq">ΣF<sub>x</sub> = 0 <span class="op">,</span> ΣF<sub>y</sub> = 0 <span class="op">,</span> ΣF<sub>z</sub> = 0</div>
+    <p>最多解 3 个未知量；空间缆绳、弹簧、撑杆问题常用。</p>
+  </div>
+</div>
+
+<p>如果假设的未知力方向与实际相反，解出来会是负数。负号不是“算错”，而是告诉你：<strong>实际方向与 FBD 上画的相反</strong>。最终答案可以保留符号，也可以翻向并写清方向。</p>
+
+<h4 id="l11-2" data-toc="刚体平衡">刚体平衡 <span class="h4-en">Rigid-body equilibrium</span></h4>
+
+<p>刚体上的力通常不共点，因此除了合力为零，还要求对任意点的合力矩为零：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Vector form</span>
+    <div class="eq">Σ<b>F</b> = <b>0</b> <span class="op">,</span> Σ<b>M</b><sub>O</sub> = <b>0</b></div>
+    <p>O 可以是刚体上或刚体外的任意点；平衡时对任意点的矩都为零。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">3D scalar equations</span>
+    <div class="eq">ΣF<sub>x</sub>, ΣF<sub>y</sub>, ΣF<sub>z</sub> <span class="op">;</span> ΣM<sub>x</sub>, ΣM<sub>y</sub>, ΣM<sub>z</sub> = 0</div>
+    <p>共 6 个方程，最多解 6 个未知量。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">2D scalar equations</span>
+    <div class="eq">ΣF<sub>x</sub> = 0 <span class="op">,</span> ΣF<sub>y</sub> = 0 <span class="op">,</span> ΣM<sub>O</sub> = 0</div>
+    <p>共 3 个方程，最多解 3 个未知量；这是本课程最常用的一组。</p>
+  </div>
+</div>
+
+<h4 id="l11-3" data-toc="替代方程与静定性">替代方程与静定性 <span class="h4-en">Alternative sets &amp; determinacy</span></h4>
+
+<p>2D 刚体平衡也可以用“两个矩 + 一个力”的替代形式：</p>
+
+<div class="formula wide">
+  <div class="eq">ΣM<sub>O</sub> = 0 <span class="op">,</span> ΣM<sub>P</sub> = 0 <span class="op">,</span> ΣF<sub>x</sub> = 0 <span class="op">(</span>或 ΣF<sub>y</sub> = 0<span class="op">)</span></div>
+  <p><strong>使用条件：</strong>O、P 两点的连线不能与保留的那个力方程的方向垂直。例如保留 ΣF<sub>x</sub> 时，OP 不能垂直于 x 轴（不能是竖直线），否则方程不独立。考试中若不确定，优先用 ΣF<sub>x</sub>、ΣF<sub>y</sub>、ΣM<sub>O</sub> 的标准组合。</p>
+</div>
+
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>情况</th><th>方程数 vs 未知量</th><th>结论</th></tr></thead>
+    <tbody>
+      <tr><td>未知量 = 独立方程数</td><td>恰好</td><td><strong>静定</strong>，可由平衡方程解出</td></tr>
+      <tr><td>未知量 &gt; 独立方程数</td><td>不足</td><td><strong>超静定</strong>，需要变形协调或材料信息</td></tr>
+      <tr><td>未知量 &lt; 独立方程数</td><td>多余</td><td>可能不平衡，或存在约束不足 / 机构</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="callout tip">
+  <p><strong>选矩心的策略：</strong>让尽可能多的未知力通过矩心，它们的力臂为零，方程中直接消失。例如梁问题常把矩心放在铰支座 A，先求另一个支座反力；再回到 ΣF 求 A 的分量。</p>
+</div>
+
+<h4 id="l11-4" data-toc="例题">例题 <span class="h4-en">Worked example</span></h4>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>2D 粒子：两根斜缆绳</b><span class="tag">particle equilibrium</span></div>
+  <div class="example-body">
+    <p>100 N 的重物由两根缆绳悬挂：左绳与水平成 30°，右绳与水平成 45°。求两绳张力 T<sub>1</sub>、T<sub>2</sub>。</p>
+    <div class="eq">ΣF<sub>x</sub>: −T<sub>1</sub> cos 30° + T<sub>2</sub> cos 45° = 0</div>
+    <div class="eq">ΣF<sub>y</sub>: T<sub>1</sub> sin 30° + T<sub>2</sub> sin 45° − 100 = 0</div>
+    <p>由第一式 <span class="eq-inline">T<sub>2</sub> = T<sub>1</sub> cos 30° / cos 45° = 1.2247T<sub>1</sub></span>。代入第二式：</p>
+    <div class="eq">0.5T<sub>1</sub> + 0.7071(1.2247T<sub>1</sub>) = 100</div>
+    <div class="eq">1.366T<sub>1</sub> = 100 <span class="op">⇒</span> T<sub>1</sub> ≈ 73.2 N <span class="op">,</span> T<sub>2</sub> ≈ 89.6 N</div>
+    <p>检查水平：73.2 cos30° = 63.4 N，89.6 cos45° = 63.4 N；检查竖直：73.2 sin30° = 36.6 N，89.6 sin45° = 63.4 N，合计 100 N。</p>
+    <details class="solution">
+      <summary>展开求解</summary>
+      <div class="sol-body">
+        <p>T<sub>1</sub> = 100 / (0.5 + 0.7071×1.2247) = 100 / 1.366 = 73.2 N；T<sub>2</sub> = 1.2247×73.2 = 89.6 N。两个方向都独立验证，说明方程与角度对应正确。</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="callout tip">
+  <p><strong>做完必须检查：</strong>把解代回原来的两个方程，分别核对水平、竖直方向是否平衡。静力学题最常见的错误不是解方程，而是角度、sin/cos 或符号在列式时就写错了；代回检查能在 30 秒内抓住大部分问题。</p>
+</div>
+
+<div class="callout warn">
+  <p><strong>未知量计数：</strong>2D 粒子只有 2 个方程，最多解 2 个未知量；如果题目给了 3 根未知缆绳，通常需要借助几何关系、对称性或先判断某根为零力杆，否则就是超静定。</p>
+</div>
+
+</article>
+
+<div class="unit-recap">
+  <h3>Unit 02 · 小结</h3>
+  <p>这一单元把“转动”量化：<strong>点矩 M<sub>O</sub> = r × F</strong> 是矢量，<strong>2D 力矩 M = Fd</strong> 是带符号标量，<strong>力偶</strong>是净力为零但矩为 Fd 的自由矢量。平衡条件则给出两套计数：粒子 2 / 3 个力方程，刚体 3 / 6 个方程。下一单元解决最关键的前置问题——如何把真实结构画成一张正确的 FBD。</p>
+</div>

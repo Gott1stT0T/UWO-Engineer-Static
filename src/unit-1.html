@@ -1,0 +1,935 @@
+<article class="lecture" id="l01">
+
+<p class="lead">第 1 讲不考公式，但它决定了你后面 19 讲的学习方式。先把 <strong>课程平台、评分结构、通过底线</strong> 搞清楚，再决定每周投入多少时间——这比一上来就刷题更划算。</p>
+
+<h4 id="l01-1" data-toc="课程怎么运作">课程怎么运作 <span class="h4-en">Course mechanics</span></h4>
+
+<p>ES1022Y 是贯穿 Fall / Winter 两个学期的工程静力学课程。课程材料、通知、成绩和推荐习题都放在 <strong>OWL Brightspace</strong>；教材是 Hibbeler 的 <em>Engineering Mechanics: Statics</em>（15th edition），并配套 <strong>MasteringEngineering</strong> 在线作业系统。讲义是主线，教材负责补细节和提供更多例题。</p>
+
+<div class="concept-grid">
+  <div class="concept">
+    <span class="c-tag">Lecture</span>
+    <b>建立概念与例题</b>
+    <p>课堂上推导公式、演示例题；讲义中的图、受力图和解题步骤是复习时最直接的入口。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Tutorial</span>
+    <b>把“看懂”变成“写对”</b>
+    <p>助教带做 required / recommended problems。不要等到 quiz 前才第一次动笔。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Mastering</span>
+    <b>在线作业与即时反馈</b>
+    <p>每道题有多次尝试；开 hint 会减少得分。先独立做，再决定是否看提示。</p>
+  </div>
+</div>
+
+<h4 id="l01-2" data-toc="评分与通过规则">评分与通过规则 <span class="h4-en">Assessment &amp; passing</span></h4>
+
+<p>下面按 2026 Fall 课程导览页整理。幻灯片里能看到旧版评分表的动画残影，<strong>以 OWL 上最新 course outline 为最终依据</strong>；但各项的相对重要性不会变：两次考试合计 60%，是绝对主线。</p>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Component</th><th>Weight</th><th>形式与要点</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Class participation</strong></td><td>10%</td><td>课堂活动、Learning Catalytics、课前/课中模块等。</td></tr>
+      <tr><td><strong>MasteringEngineering assignments</strong></td><td>10%</td><td>全年 12 次（每学期 6 次）；逾期提交按截止时已完成部分计分。</td></tr>
+      <tr><td><strong>Quizzes ×4</strong></td><td>20%</td><td>每学期 2 次，在 tutorial 之外安排；<strong>取最好的 3 次</strong>，缺考自动计 0 并可能被 drop。</td></tr>
+      <tr><td><strong>Mid-year exam</strong></td><td>30%</td><td>12 月考试周，2 小时，覆盖秋季内容。</td></tr>
+      <tr><td><strong>Final exam</strong></td><td>30%</td><td>4 月考试周，2 小时，覆盖全年内容。</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="callout danger">
+  <p><strong>通过底线：</strong>mid-year 与 final 的加权平均必须至少 <strong>50%</strong>，并且 April final 本人至少 <strong>40%</strong>。两条任一不满足，最终成绩取“计算成绩”与 <strong>48%</strong> 中较低者。也就是说，平时分再高，也不能替代考试底线。</p>
+</div>
+
+<div class="callout warn">
+  <p><strong>闭卷规则：</strong>quiz、midterm、final 都是 closed book；唯一允许的辅助工具是 <strong>non-programmable calculator</strong>。考试前到 OWL 核对允许的计算器型号，不要带错。</p>
+</div>
+
+<h4 id="l01-3" data-toc="工具链与学习资源">工具链与学习资源 <span class="h4-en">Tools &amp; resources</span></h4>
+
+<ul class="checklist">
+  <li><strong>Brightspace / OWL：</strong>课程通知、讲义、考试房间、成绩、推荐习题都在这里；每周至少检查两次。</li>
+  <li><strong>教材 + eText：</strong>Hibbeler 15th；每讲末尾会给出对应章节，先读讲义再回教材看推导。</li>
+  <li><strong>MasteringEngineering：</strong>用 course ID 注册；student ID 填 UWO 邮箱 @ 前面的部分，全部小写。</li>
+  <li><strong>计算器：</strong>非编程、允许型号；熟练使用角度/弧度切换、三角函数、反三角函数和科学计数法。</li>
+  <li><strong>推荐习题：</strong>OWL 上按 topic 分类；做完对答案不够，要能复述每一步为什么这样做。</li>
+</ul>
+
+<h4 id="l01-4" data-toc="本学期的学习节奏">本学期的学习节奏 <span class="h4-en">A workable rhythm</span></h4>
+
+<ol class="steps">
+  <li><strong>课前 20 分钟</strong>把下一讲讲义翻一遍，只看标题、图和 objectives，标出看不懂的符号。</li>
+  <li><strong>课后 24 小时内</strong>合上讲义，自己重画一遍关键受力图或矢量图，再对照讲义修正。</li>
+  <li><strong>每周一次</strong>把本讲公式放进一张“公式卡”：公式、适用条件、一个最小例题、一个常见错误。</li>
+  <li><strong>每个单元结束</strong>做 2–3 道综合题，优先选需要先画 FBD、再列平衡方程的题，而不是只套公式的题。</li>
+  <li><strong>考前</strong>用原件课件快速回看图中的几何关系；静力学的失分大多不是不会公式，而是图看错、力臂找错。</li>
+</ol>
+
+<h4 id="l01-5" data-toc="行政与支持">行政与支持 <span class="h4-en">Consideration, integrity &amp; help</span></h4>
+
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>事项</th><th>要点</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Academic consideration</strong></td><td>通过 Student Absence Portal 提交；quiz 有“best 3 of 4”的内置弹性，undocumented absence 不适用；mid-year / final 需要 supporting documentation。</td></tr>
+      <tr><td><strong>Academic integrity</strong></td><td>作弊属于 scholastic offence，可能导致课程零分甚至更严重的学术处罚；作业与考试都必须独立完成。</td></tr>
+      <tr><td><strong>Getting help</strong></td><td>tutorial 上问 TA，或参加 office hours；不要等到 quiz / exam 前才第一次问问题。</td></tr>
+      <tr><td><strong>Course schedule</strong></td><td>课程进度表、考试房间、推荐习题都在 OWL；instructor 可能根据课程情况调整内容。</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="keyline">
+  <span class="kl-mark">1</span>
+  <p><b>这一讲真正要带走的一句话：</b>静力学不是“背 20 个公式”，而是“把真实结构翻译成一张正确的 FBD，再用三条平衡方程把它解出来”。后面的每一讲都在为这件事服务。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l02">
+
+<p class="lead">这一讲建立整门课的语言：什么是 <strong>mechanics / statics</strong>，力与质量在单位制中如何区分，以及为什么工程计算必须做量纲检查和有效数字控制。</p>
+
+<h4 id="l02-1" data-toc="Mechanics 与静力学">Mechanics 与静力学的位置 <span class="h4-en">Where statics sits</span></h4>
+
+<p><strong>Mechanics</strong> 研究物体在受力后发生什么。按研究对象可以分成三大支：</p>
+
+<div class="concept-grid">
+  <div class="concept">
+    <span class="c-tag">Rigid body</span>
+    <b>刚体力学</b>
+    <p>忽略变形，只研究整体平衡与运动。静力学（statics）和动力学（dynamics）都在这里。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Deformable body</span>
+    <b>变形体力学</b>
+    <p>考虑应力、应变与变形；后续的材料力学、结构力学从这里展开。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Fluids</span>
+    <b>流体力学</b>
+    <p>研究液体与气体的静止和流动；不可压缩 / 可压缩是常见分类。</p>
+  </div>
+</div>
+
+<p><strong>Statics</strong> 处理“静止或匀速运动”的物体，核心是 <strong>equilibrium</strong>；<strong>Dynamics</strong> 处理有加速度的运动。工程静力学的典型荷载包括自重、车辆、人群、风、波浪和地震作用——它们最终都要被抽象成力或力偶。</p>
+
+<h4 id="l02-2" data-toc="基本量与理想化">四个基本量与三种理想化 <span class="h4-en">Quantities &amp; idealizations</span></h4>
+
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Quantity</th><th>含义</th><th>典型单位</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Length, L</strong></td><td>确定点在空间中的位置，描述系统尺寸</td><td>m, ft</td></tr>
+      <tr><td><strong>Time, T</strong></td><td>度量事件发生的先后与持续</td><td>s</td></tr>
+      <tr><td><strong>Mass, m</strong></td><td>度量物体的惯性（抵抗速度改变的能力）</td><td>kg, slug</td></tr>
+      <tr><td><strong>Force, F</strong></td><td>一个物体对另一个物体的“推 / 拉”，是矢量</td><td>N, lb</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<p>为了能做计算，静力学使用三种理想化：</p>
+<ul>
+  <li><strong>Particle（质点）：</strong>尺寸可忽略，所有力的作用线交于同一点（concurrent forces）。只考虑平移，不产生力矩。</li>
+  <li><strong>Rigid body（刚体）：</strong>变形可忽略，内部各点相对位置不变；力可以不在同一点，因而会产生力矩。</li>
+  <li><strong>Concentrated force（集中力）：</strong>假设力作用在一个点上；当实际接触面积远小于物体尺寸时是合理近似。</li>
+</ul>
+
+<h4 id="l02-3" data-toc="Newton 三定律">Newton 三定律 <span class="h4-en">Newton's laws</span></h4>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">First law · equilibrium</span>
+    <div class="eq"><b>F</b><sub>net</sub> = <b>0</b> <span class="op">⇒</span> <b>v</b> = constant</div>
+    <p>不受不平衡力时，物体保持静止或匀速直线运动。静力学就是它的“静止”版本。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Second law · motion</span>
+    <div class="eq"><b>F</b> = m<b>a</b></div>
+    <p>力与加速度同向，大小成正比。静力学中 <b>a</b> = 0，所以 Σ<b>F</b> = 0。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Third law · action–reaction</span>
+    <div class="eq"><b>F</b><sub>A on B</sub> = −<b>F</b><sub>B on A</sub></div>
+    <p>作用力与反作用力等大、共线、反向，分别作用在<strong>不同</strong>物体上。画多杆结构 FBD 时，这条定律决定销连接两侧的力如何配对。</p>
+  </div>
+</div>
+
+<h4 id="l02-4" data-toc="单位制与重量">单位制与重量 <span class="h4-en">Units &amp; weight</span></h4>
+
+<p>四个基本量并不独立：Newton 第二定律把它们联系起来。以 SI 为例，取长度、质量、时间为基本单位，力就是导出单位：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">SI force unit</span>
+    <div class="eq">1 N = 1 kg·m/s<sup>2</sup></div>
+    <p>质量用 kg，长度用 m，时间用 s；力用 N。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">USCS force unit</span>
+    <div class="eq">1 lb = 1 slug·ft/s<sup>2</sup></div>
+    <p>USCS 中 lb 是力，slug 是质量；不要把 lb 当质量。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Weight</span>
+    <div class="eq"><b>W</b> = m<b>g</b> <span class="op">,</span> g = 9.81 m/s<sup>2</sup> <span class="op">(</span>32.2 ft/s<sup>2</sup><span class="op">)</span></div>
+    <p>重量是地球对物体的引力，单位是力；质量是惯性，单位是 kg 或 slug。考试中写 “mass = 40 kg” 与 “weight = 392 N” 是两件事。</p>
+  </div>
+</div>
+
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Quantity</th><th>SI</th><th>USCS</th><th>换算</th></tr></thead>
+    <tbody>
+      <tr><td>Length</td><td>m</td><td>ft</td><td>1 ft = 0.3048 m</td></tr>
+      <tr><td>Mass</td><td>kg</td><td>slug</td><td>1 slug = 14.5939 kg</td></tr>
+      <tr><td>Force</td><td>N</td><td>lb</td><td>1 lb = 4.44822 N</td></tr>
+      <tr><td>Moment</td><td>N·m</td><td>lb·ft</td><td>1 lb·ft = 1.35582 N·m</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>把密度换算成 SI</b><span class="tag">unit conversion</span></div>
+  <div class="example-body">
+    <p>水的密度为 1.94 slug/ft³，用 SI 表示并保留 3 位有效数字。</p>
+    <div class="eq">1.94 <span class="frac"><span>slug</span><span>ft<sup>3</sup></span></span> × <span class="frac"><span>14.5939 kg</span><span>1 slug</span></span> × <span class="frac"><span>1 ft<sup>3</sup></span><span>0.0283168 m<sup>3</sup></span></span> ≈ 1000 <span class="frac"><span>kg</span><span>m<sup>3</sup></span></span></div>
+    <p>结果约为 <strong>1.00 × 10³ kg/m³</strong>。换算时把单位当成代数因子，让旧单位约掉，比死记系数可靠。</p>
+  </div>
+</div>
+
+<h4 id="l02-5" data-toc="有效数字与解题流程">有效数字与解题流程 <span class="h4-en">Sig figs &amp; IPE</span></h4>
+
+<p>课程要求最终答案保留 <strong>3 位有效数字</strong>。中间计算多保留 1 位，避免连续舍入误差。例如 5.437821 kN：中间用 5.438 kN，最终写 <strong>5.44 kN</strong>。判断乘除时看有效数字位数，加减时看小数位；工程题不必过度纠结，但不要给 8 位小数。</p>
+
+<ol class="steps">
+  <li><strong>INTERPRET：</strong>读题，明确已知、未知和要求的单位；在图上标出几何关系。</li>
+  <li><strong>PLAN：</strong>决定用哪条原理、是否需要 FBD、选哪个矩心；先想步骤再动笔。</li>
+  <li><strong>EXECUTE：</strong>画图、列方程、代数求解；每一步写单位。</li>
+  <li><strong>CHECK：</strong>量纲是否一致？数量级是否合理？方向符号是否说得通？代回方程检验。</li>
+</ol>
+
+<div class="callout exam">
+  <p><strong>考试习惯：</strong>先写“ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0, ΣM<sub>O</sub> = 0”再代入数字，比直接按计算器更容易拿过程分；如果最终符号为负，要写一句“负号表示实际方向与假设相反”。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l03">
+
+<p class="lead">力不是“一个数”，而是 <strong>大小 + 方向 + 作用点</strong>。这一讲先把矢量语言建立起来：用箭头表示力，用单位向量表示方向，再用平行四边形 / 三角形法则把多个力合成一个合力。</p>
+
+<h4 id="l03-1" data-toc="Scalar 与 vector">从 scalar 到 vector <span class="h4-en">Scalars &amp; vectors</span></h4>
+
+<p><strong>Scalar</strong> 只需要大小就能完整描述，例如长度、质量、时间、温度。<strong>Vector</strong> 还需要方向，例如力、位置、位移、力矩、速度。手写时矢量加箭头（<b>F</b>），教材用黑体；大小用斜体 <i>F</i>。</p>
+
+<div class="concept-grid">
+  <div class="concept">
+    <span class="c-tag">Magnitude</span>
+    <b>大小</b>
+    <p>用箭头的长度按比例表示，例如 1 cm = 10 N；34 N 就画 3.4 cm。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Direction</span>
+    <b>方向</b>
+    <p>作用线与参考轴之间的夹角；在 3D 中需要两个角或方向余弦。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Sense</span>
+    <b>指向</b>
+    <p>同一条作用线上的两种相反方向，由箭头尖端表示。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Application</span>
+    <b>作用点</b>
+    <p>力作用在哪里；对刚体，沿作用线滑动不改变外效应（后面会用到）。</p>
+  </div>
+</div>
+
+<h4 id="l03-2" data-toc="单位向量与 i j k">单位向量与 i / j / k <span class="h4-en">Unit vectors</span></h4>
+
+<p>单位向量（unit vector）用来<strong>只表示方向</strong>：长度为 1、无量纲，方向与原矢量相同。把任意矢量除以自己的大小，就得到它的单位向量。</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Unit vector of A</span>
+    <div class="eq"><b>u</b><sub>A</sub> = <span class="frac"><span><b>A</b></span><span>A</span></span></div>
+    <p>|u<sub>A</sub>| = 1；A = A u<sub>A</sub>。单位向量保留了方向，丢掉了大小。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Cartesian unit vectors</span>
+    <div class="eq"><b>i</b>, <b>j</b>, <b>k</b> <span class="op">→</span> x, y, z</div>
+    <p>分别指向 +x、+y、+z；前面加负号表示指向负轴。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Cartesian vector form</span>
+    <div class="eq"><b>A</b> = A<sub>x</sub><b>i</b> + A<sub>y</sub><b>j</b> + A<sub>z</sub><b>k</b></div>
+    <p>这是整门课最重要的书写方式：把“方向”编码进 i、j、k，把“大小和正负”编码进分量。</p>
+  </div>
+</div>
+
+<h4 id="l03-3" data-toc="三种矢量合成法">三种矢量合成法 <span class="h4-en">Vector addition</span></h4>
+
+<p>矢量加法满足交换律：<span class="eq-inline"><b>A</b> + <b>B</b> = <b>B</b> + <b>A</b></span>。几何上有三种等价做法：</p>
+
+<ol class="steps">
+  <li><strong>Parallelogram law（平行四边形法则）</strong>把 A、B 从同一点画出，补成平行四边形，对角线就是合力 R。</li>
+  <li><strong>Triangle rule（三角形法则）</strong>把 B 的尾接到 A 的头，再从 A 的尾画到 B 的头；顺序可以交换。</li>
+  <li><strong>Vector polygon（多边形法则）</strong>三个以上矢量首尾相接，从第一个尾到最后一个头就是合力。</li>
+</ol>
+
+<figure class="figure">
+  <svg class="fig-svg" viewBox="0 0 640 300" role="img" aria-label="平行四边形法则与三角形法则示意">
+    <defs>
+      <marker id="m03a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent)"/></marker>
+      <marker id="m03b" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent-2)"/></marker>
+      <marker id="m03r" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent-3)"/></marker>
+    </defs>
+    <text x="62" y="28" class="label-sm">PARALLELOGRAM</text>
+    <line x1="72" y1="238" x2="205" y2="238" class="grid"/>
+    <line x1="72" y1="238" x2="72" y2="105" class="grid"/>
+    <line x1="72" y1="238" x2="202" y2="128" class="accent mid" marker-end="url(#m03a)"/>
+    <line x1="72" y1="238" x2="272" y2="202" class="orange mid" marker-end="url(#m03b)"/>
+    <line x1="202" y1="128" x2="402" y2="92" class="guide"/>
+    <line x1="272" y1="202" x2="402" y2="92" class="guide"/>
+    <line x1="72" y1="238" x2="402" y2="92" class="teal bold" marker-end="url(#m03r)"/>
+    <text x="112" y="171" class="label-accent">A</text>
+    <text x="163" y="229" class="label-orange">B</text>
+    <rect x="226" y="136" width="100" height="20" rx="4" fill="var(--surface)" opacity=".92"/>
+    <text x="233" y="151" class="label" fill="var(--accent-3)">R = A + B</text>
+    <text x="62" y="277" class="label-sm">对角线 = 合力；两邻边 = 分力</text>
+
+    <line x1="356" y1="50" x2="356" y2="278" class="grid"/>
+    <text x="378" y="28" class="label-sm">TRIANGLE</text>
+    <line x1="382" y1="238" x2="532" y2="238" class="accent mid" marker-end="url(#m03a)"/>
+    <line x1="532" y1="238" x2="596" y2="118" class="orange mid" marker-end="url(#m03b)"/>
+    <line x1="382" y1="238" x2="596" y2="118" class="teal bold" marker-end="url(#m03r)"/>
+    <text x="447" y="256" class="label-accent">A</text>
+    <text x="572" y="187" class="label-orange">B</text>
+    <text x="456" y="158" class="label" fill="var(--accent-3)">R</text>
+    <text x="386" y="277" class="label-sm">首尾相接；从起点到终点</text>
+  </svg>
+  <figcaption>两种画法得到同一个 R。注意：平行四边形中 A、B 从同一点出发；三角形中 B 的尾接在 A 的头上。</figcaption>
+</figure>
+
+<h4 id="l03-4" data-toc="三角学与分解">三角学与分解 <span class="h4-en">Trigonometry &amp; resolution</span></h4>
+
+<p>当两个力不构成直角三角形时，用余弦定理求合力大小、正弦定理求方向。关键是把“矢量夹角”与“三角形内角”分清楚。</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Parallelogram · included angle θ</span>
+    <div class="eq">R<sup>2</sup> = A<sup>2</sup> + B<sup>2</sup> + 2AB cos θ</div>
+    <p>θ 是两个矢量<strong>尾对尾</strong>时的夹角。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Triangle · interior angle c</span>
+    <div class="eq">C<sup>2</sup> = A<sup>2</sup> + B<sup>2</sup> − 2AB cos c</div>
+    <p>c 是三角形内角；首尾相接时 c = 180° − θ。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Sine law</span>
+    <div class="eq"><span class="frac"><span>A</span><span>sin a</span></span> = <span class="frac"><span>B</span><span>sin b</span></span> = <span class="frac"><span>C</span><span>sin c</span></span></div>
+    <p>边与<strong>对角</strong>成正弦比。求方向时，先确认角对应的边，避免把角配错。</p>
+  </div>
+</div>
+
+<p><strong>Decomposition（分解）</strong>是合成的逆过程：把一个矢量沿两个给定方向 u、v 分解，使两个分量之和等于原矢量。工程上最常用的是沿 x、y（或 x、y、z）分解，因为垂直分量可以独立相加。</p>
+
+<h4 id="l03-5" data-toc="例题与易错点">例题与易错点 <span class="h4-en">Worked example</span></h4>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>两个等长矢量的合力</b><span class="tag">triangle rule</span></div>
+  <div class="example-body">
+    <p>两个大小均为 100 N 的力，尾对尾夹角为 60°，求合力大小与方向。</p>
+    <p>用平行四边形公式，θ = 60°：</p>
+    <div class="eq">R = √(100<sup>2</sup> + 100<sup>2</sup> + 2·100·100·cos 60°) = √30000 ≈ 173 N</div>
+    <p>因为两个分力等长，合力平分夹角，方向为两个力的角平分线（距每个力 30°）。若用三角形法则，首尾相接后的内角是 120°，代入余弦定理同样得到 173 N。</p>
+    <details class="solution">
+      <summary>展开关键步骤</summary>
+      <div class="sol-body">
+        <p>余弦定理：R² = 100² + 100² + 2(100)(100)(0.5) = 30000，所以 R = 173.2 N；保留 3 位有效数字为 <strong>173 N</strong>。方向：由于对称，R 与任一分力成 30°。</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="callout warn">
+  <p><strong>最常见的三个错误：</strong></p>
+  <p>1）把“尾对尾夹角 θ”直接当成三角形内角 c 代入余弦定理，导致符号反了；<br>
+  2）正弦定理中把边和不对应的角配对；<br>
+  3）分解时把斜边当成分量，或把 sin / cos 用反。</p>
+</div>
+
+<div class="callout tip">
+  <p><strong>做题顺序：</strong>先画矢量图并标出已知角 → 判断是“合成”还是“分解” → 选择平行四边形 / 三角形 / 分量法 → 最后用计算器前先估算数量级。静力学的图比公式更重要。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l04">
+
+<p class="lead">这一讲把矢量从“箭头”升级成“坐标”：用 <strong>直角分量</strong> 表示大小与方向，用 <strong>方向余弦</strong> 描述 3D 方向。之后所有力、位置和力矩的计算都会回到这套语言。</p>
+
+<h4 id="l04-1" data-toc="2D 直角分量">2D 直角分量 <span class="h4-en">Rectangular components</span></h4>
+
+<p>若 F 与 +x 轴的夹角为 θ，则沿 x、y 的分量分别为 <span class="eq-inline">F<sub>x</sub> = F cos θ</span>、<span class="eq-inline">F<sub>y</sub> = F sin θ</span>。这里的 F<sub>x</sub>、F<sub>y</sub> 是<strong>带符号的标量</strong>：指向 +x / +y 为正，指向负轴为负。</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Components from magnitude &amp; angle</span>
+    <div class="eq">F<sub>x</sub> = F cos θ <span class="op">,</span> F<sub>y</sub> = F sin θ</div>
+    <p>θ 从 +x 轴量起；若给的是与 y 轴或斜面的夹角，先换算成与 +x 的角。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Magnitude &amp; direction</span>
+    <div class="eq">F = √(F<sub>x</sub><sup>2</sup> + F<sub>y</sub><sup>2</sup>) <span class="op">,</span> tan θ = <span class="frac"><span>F<sub>y</sub></span><span>F<sub>x</sub></span></span></div>
+    <p>用 atan2 的思维方式定象限：反三角函数只给 −90° 到 90°，必须根据 F<sub>x</sub>、F<sub>y</sub> 的符号修正。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Cartesian form in 2D</span>
+    <div class="eq"><b>F</b> = F<sub>x</sub><b>i</b> + F<sub>y</sub><b>j</b></div>
+    <p>分量是“坐标”，不是“大小”。写 F<sub>x</sub> = −30 N 比写“30 N 向左”更适合进入代数运算。</p>
+  </div>
+</div>
+
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>象限</th><th>F<sub>x</sub></th><th>F<sub>y</sub></th><th>方向角 θ（从 +x 逆时针）</th></tr></thead>
+    <tbody>
+      <tr><td>I</td><td>+</td><td>+</td><td>θ = tan<sup>−1</sup>(F<sub>y</sub>/F<sub>x</sub>)</td></tr>
+      <tr><td>II</td><td>−</td><td>+</td><td>180° − tan<sup>−1</sup>(F<sub>y</sub>/|F<sub>x</sub>|)</td></tr>
+      <tr><td>III</td><td>−</td><td>−</td><td>180° + tan<sup>−1</sup>(|F<sub>y</sub>|/|F<sub>x</sub>|)</td></tr>
+      <tr><td>IV</td><td>+</td><td>−</td><td>360° − tan<sup>−1</sup>(|F<sub>y</sub>|/F<sub>x</sub>)</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h4 id="l04-2" data-toc="3D Cartesian vector">3D Cartesian vector <span class="h4-en">Three dimensions</span></h4>
+
+<p>空间矢量可以有一个、两个或三个直角分量。标准写法是：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Vector form</span>
+    <div class="eq"><b>A</b> = A<sub>x</sub><b>i</b> + A<sub>y</sub><b>j</b> + A<sub>z</sub><b>k</b></div>
+    <p>i、j、k 分别沿 +x、+y、+z；分量可正可负。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Magnitude</span>
+    <div class="eq">A = √(A<sub>x</sub><sup>2</sup> + A<sub>y</sub><sup>2</sup> + A<sub>z</sub><sup>2</sup>)</div>
+    <p>二维勾股定理在三维中的直接推广；先平方再开方，别漏掉 z。</p>
+  </div>
+</div>
+
+<h4 id="l04-3" data-toc="方向余弦">方向余弦 <span class="h4-en">Coordinate direction angles</span></h4>
+
+<p>3D 矢量的方向用三个坐标方向角 α、β、γ 描述，分别从矢量尾端量到 <strong>+x、+y、+z</strong> 轴，范围是 0°–180°。它们的余弦就是单位向量的三个分量：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Direction cosines</span>
+    <div class="eq">cos α = <span class="frac"><span>A<sub>x</sub></span><span>A</span></span>, cos β = <span class="frac"><span>A<sub>y</sub></span><span>A</span></span>, cos γ = <span class="frac"><span>A<sub>z</sub></span><span>A</span></span></div>
+    <p>α、β、γ 不是矢量两两之间的夹角，也不是欧拉角；它们分别对应三条正坐标轴。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Unit vector</span>
+    <div class="eq"><b>u</b><sub>A</sub> = cos α <b>i</b> + cos β <b>j</b> + cos γ <b>k</b></div>
+    <p>因为 |u<sub>A</sub>| = 1，立即得到下面的恒等式。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Identity</span>
+    <div class="eq">cos<sup>2</sup>α + cos<sup>2</sup>β + cos<sup>2</sup>γ = 1</div>
+    <p>已知两个方向角可求第三个；但开方后要由该分量正负决定取 + 还是 −，因此角度可能小于或大于 90°。</p>
+  </div>
+</div>
+
+<figure class="figure">
+  <svg class="fig-svg" viewBox="0 0 640 330" role="img" aria-label="三维笛卡尔坐标、矢量与方向角示意">
+    <defs>
+      <marker id="m04" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent)"/></marker>
+      <marker id="m04g" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="var(--muted)"/></marker>
+    </defs>
+    <line x1="96" y1="252" x2="330" y2="252" class="axis thin" marker-end="url(#m04g)"/>
+    <line x1="96" y1="252" x2="38" y2="150" class="axis thin" marker-end="url(#m04g)"/>
+    <line x1="96" y1="252" x2="96" y2="48" class="axis thin" marker-end="url(#m04g)"/>
+    <text x="337" y="256" class="label">x</text>
+    <text x="26" y="145" class="label">y</text>
+    <text x="90" y="38" class="label">z</text>
+    <text x="72" y="270" class="label-sm">O</text>
+    <line x1="96" y1="252" x2="286" y2="105" class="accent bold" marker-end="url(#m04)"/>
+    <line x1="286" y1="105" x2="286" y2="252" class="guide"/>
+    <line x1="96" y1="252" x2="286" y2="252" class="guide"/>
+    <line x1="286" y1="252" x2="286" y2="105" class="guide dash"/>
+    <line x1="286" y1="252" x2="176" y2="252" class="orange mid"/>
+    <line x1="286" y1="252" x2="286" y2="190" class="teal mid"/>
+    <text x="214" y="112" class="label-accent">A</text>
+    <text x="208" y="272" class="label-sm">A<tspan baseline-shift="sub">x</tspan></text>
+    <text x="238" y="208" class="label-sm">A<tspan baseline-shift="sub">y</tspan></text>
+    <text x="296" y="164" class="label-sm">A<tspan baseline-shift="sub">z</tspan></text>
+    <path d="M 148 252 A 52 52 0 0 0 136 225" class="orange thin" fill="none"/>
+    <text x="146" y="238" class="label-orange">α</text>
+    <path d="M 122 223 A 44 44 0 0 1 145 218" class="teal thin" fill="none"/>
+    <text x="126" y="205" class="label" fill="var(--accent-3)">β</text>
+    <path d="M 96 205 A 47 47 0 0 1 121 210" class="accent thin" fill="none"/>
+    <text x="74" y="205" class="label-accent">γ</text>
+    <text x="350" y="96" class="label-sm">cos α = Aₓ / A</text>
+    <text x="350" y="116" class="label-sm">cos β = A_y / A</text>
+    <text x="350" y="136" class="label-sm">cos γ = A_z / A</text>
+    <text x="350" y="166" class="label-sm">cos²α + cos²β + cos²γ = 1</text>
+    <line x1="350" y1="182" x2="560" y2="182" class="grid"/>
+    <text x="350" y="206" class="label-sm">方向角范围：0°–180°</text>
+  </svg>
+  <figcaption>方向角分别量到三条正坐标轴，而不是两两矢量之间。单位向量的三个分量就是三个方向余弦。</figcaption>
+</figure>
+
+<h4 id="l04-4" data-toc="两角表示法">两角表示法 <span class="h4-en">Alternative two-angle form</span></h4>
+
+<p>工程图有时不给 α、β、γ，而给两个角：φ 是矢量与 +z 轴的夹角，θ 是它在 x–y 平面上的投影与 +x 轴的夹角。此时先分解 z 与投影，再把投影分解到 x、y：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Vertical &amp; projected component</span>
+    <div class="eq">A<sub>z</sub> = A cos φ <span class="op">,</span> A′ = A sin φ</div>
+    <p>A′ 是矢量在 x–y 平面内的投影长度。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">In-plane components</span>
+    <div class="eq">A<sub>x</sub> = A′ cos θ <span class="op">,</span> A<sub>y</sub> = A′ sin θ</div>
+    <p>θ 从 +x 轴量起，在投影平面内逆时针为正。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Combined</span>
+    <div class="eq">A<sub>x</sub> = A sin φ cos θ <span class="op">,</span> A<sub>y</sub> = A sin φ sin θ <span class="op">,</span> A<sub>z</sub> = A cos φ</div>
+    <p>讲义特别提醒：<strong>不要死记这条长公式</strong>，要会画出“竖直 + 投影”的两步三角形，现场推。</p>
+  </div>
+</div>
+
+<h4 id="l04-5" data-toc="例题与检查">例题与检查 <span class="h4-en">Worked example</span></h4>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>由分量求方向角</b><span class="tag">direction cosines</span></div>
+  <div class="example-body">
+    <p>A = 3i − 4j + 12k（长度单位）。求 |A| 与三个方向角。</p>
+    <div class="eq">A = √(3<sup>2</sup> + (−4)<sup>2</sup> + 12<sup>2</sup>) = √169 = 13</div>
+    <div class="eq">α = cos<sup>−1</sup>(3/13) ≈ 76.7° <span class="op">,</span> β = cos<sup>−1</sup>(−4/13) ≈ 108° <span class="op">,</span> γ = cos<sup>−1</sup>(12/13) ≈ 22.6°</div>
+    <p>检查：cos²α + cos²β + cos²γ = (9 + 16 + 144)/169 = 1。β &gt; 90° 说明矢量指向 −y 一侧。</p>
+    <details class="solution">
+      <summary>展开计算细节</summary>
+      <div class="sol-body">
+        <p>cos α = 3/13 = 0.2308 → α = 76.7°；cos β = −4/13 = −0.3077 → β = 107.9°；cos γ = 12/13 = 0.9231 → γ = 22.6°。三个角不要求相加等于 180°，它们不是同一个平面内的角。</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="callout warn">
+  <p><strong>易错点：</strong>① 把方向角当成“矢量与坐标平面的夹角”；② 用 tan<sup>−1</sup> 求方向时忘记象限；③ 认为 α + β + γ = 180°；④ 在 3D 中漏掉 z 分量；⑤ 两角表示中把 φ 与 θ 的 sin / cos 对调。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l05">
+
+<p class="lead">这一讲把“分量相加”变成可执行的流程，并引入两个关键工具：<strong>position vector</strong> 与 <strong>force directed along a cable</strong>。凡是题目给你点的坐标或缆绳两端，通常都在暗示用这两招。</p>
+
+<h4 id="l05-1" data-toc="分量法合成">分量法合成 <span class="h4-en">Addition by components</span></h4>
+
+<p>多个力相加时，不需要反复画平行四边形。把每个力写成 Cartesian vector，然后分别对 x、y、z 分量求和：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Resultant components</span>
+    <div class="eq">F<sub>Rx</sub> = ΣF<sub>x</sub> <span class="op">,</span> F<sub>Ry</sub> = ΣF<sub>y</sub> <span class="op">,</span> F<sub>Rz</sub> = ΣF<sub>z</sub></div>
+    <p>先定正方向，再逐项带符号相加；负分量就是指向负轴。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Magnitude &amp; direction</span>
+    <div class="eq">F<sub>R</sub> = √(F<sub>Rx</sub><sup>2</sup> + F<sub>Ry</sub><sup>2</sup> + F<sub>Rz</sub><sup>2</sup>)</div>
+    <p>2D 时去掉 z 项；方向角仍按方向余弦求。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Resultant vector</span>
+    <div class="eq"><b>F</b><sub>R</sub> = F<sub>Rx</sub><b>i</b> + F<sub>Ry</sub><b>j</b> + F<sub>Rz</sub><b>k</b></div>
+    <p>如果只需要合力大小和方向，先求三个分量；如果题目要 Cartesian form，直接保留这个结果。</p>
+  </div>
+</div>
+
+<h4 id="l05-2" data-toc="位置与位移矢量">位置与位移矢量 <span class="h4-en">Position &amp; displacement</span></h4>
+
+<p>点 P(x, y, z) 相对原点 O 的位置矢量是 <span class="eq-inline"><b>r</b> = x<b>i</b> + y<b>j</b> + z<b>k</b></span>。从 A 指向 B 的位移矢量则用“<strong>头减尾</strong>”：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Displacement A → B</span>
+    <div class="eq"><b>r</b><sub>AB</sub> = <b>r</b><sub>B</sub> − <b>r</b><sub>A</sub></div>
+    <p>不是 A−B，而是 B−A。记成“<strong>终点减起点</strong>”最稳；顺序反了，力就会指向相反方向。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Component form</span>
+    <div class="eq">(x<sub>B</sub>−x<sub>A</sub>)<b>i</b> + (y<sub>B</sub>−y<sub>A</sub>)<b>j</b> + (z<sub>B</sub>−z<sub>A</sub>)<b>k</b></div>
+    <p>顺序反了，力就会指向相反方向。</p>
+  </div>
+</div>
+
+<h4 id="l05-3" data-toc="沿缆绳的力">沿缆绳的力 <span class="h4-en">Force along a cable</span></h4>
+
+<p>若已知缆绳两端 A、B 的坐标和绳中张力大小 F，求作用在 A 点的力：先求 A→B 的位移，再单位化，最后乘大小。</p>
+
+<ol class="steps">
+  <li><strong>写 r<sub>AB</sub>：</strong>终点 B 减起点 A，确保方向从 A 指向 B。</li>
+  <li><strong>求长度：</strong>|r<sub>AB</sub>| = √(Δx² + Δy² + Δz²)。</li>
+  <li><strong>单位化：</strong>u<sub>AB</sub> = r<sub>AB</sub> / |r<sub>AB</sub>|。</li>
+  <li><strong>乘张力：</strong>F = F u<sub>AB</sub>，写成 Cartesian vector。</li>
+</ol>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Unit vector along AB</span>
+    <div class="eq"><b>u</b><sub>AB</sub> = <span class="frac"><span><b>r</b><sub>AB</sub></span><span>|<b>r</b><sub>AB</sub>|</span></span></div>
+    <p>单位向量只编码方向；长度在分母里被约掉。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Force vector</span>
+    <div class="eq"><b>F</b> = F <b>u</b><sub>AB</sub></div>
+    <p>F 是张力大小（正数）；方向由 u<sub>AB</sub> 决定。</p>
+  </div>
+</div>
+
+<figure class="figure">
+  <svg class="fig-svg" viewBox="0 0 640 300" role="img" aria-label="缆绳 AB 沿两点坐标方向的力矢量">
+    <defs>
+      <marker id="m05" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent)"/></marker>
+      <marker id="m05o" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent-2)"/></marker>
+    </defs>
+    <line x1="70" y1="250" x2="330" y2="250" class="axis thin"/>
+    <line x1="70" y1="250" x2="70" y2="70" class="axis thin"/>
+    <text x="338" y="254" class="label">x</text>
+    <text x="62" y="60" class="label">y</text>
+    <circle cx="115" cy="208" r="4" class="accent-fill"/>
+    <circle cx="300" cy="92" r="4" class="orange-fill"/>
+    <text x="98" y="228" class="label-accent">A (x_A, y_A, z_A)</text>
+    <text x="280" y="76" class="label-orange">B (x_B, y_B, z_B)</text>
+    <line x1="115" y1="208" x2="300" y2="92" class="accent mid" marker-end="url(#m05)"/>
+    <text x="177" y="146" class="label-accent">r_AB</text>
+    <line x1="300" y1="92" x2="390" y2="127" class="orange bold" marker-end="url(#m05o)"/>
+    <text x="338" y="104" class="label-orange">F = F u_AB</text>
+    <line x1="115" y1="208" x2="300" y2="208" class="guide"/>
+    <line x1="300" y1="208" x2="300" y2="92" class="guide"/>
+    <line x1="300" y1="208" x2="115" y2="208" class="guide"/>
+    <text x="190" y="226" class="label-sm">Δx = x_B − x_A</text>
+    <text x="308" y="162" class="label-sm">Δy</text>
+    <text x="420" y="150" class="label-sm">方向：尾 → 头</text>
+    <text x="420" y="170" class="label-sm">大小：F</text>
+  </svg>
+  <figcaption>r<sub>AB</sub> 的箭头必须从 A 指向 B；如果你把 A、B 写反，力就会反向。缆绳只能拉，所以力从连接点指向缆绳另一端。</figcaption>
+</figure>
+
+<h4 id="l05-4" data-toc="例题">例题 <span class="h4-en">Worked example</span></h4>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>沿 AB 的 100 N 力</b><span class="tag">cable force</span></div>
+  <div class="example-body">
+    <p>A(2, 0, 0) m，B(0, 3, 6) m，缆绳 AB 中张力为 100 N。求作用在 A 点、沿 AB 的力矢量。</p>
+    <div class="eq"><b>r</b><sub>AB</sub> = (0−2)<b>i</b> + (3−0)<b>j</b> + (6−0)<b>k</b> = −2<b>i</b> + 3<b>j</b> + 6<b>k</b></div>
+    <div class="eq">|<b>r</b><sub>AB</sub>| = √((−2)<sup>2</sup> + 3<sup>2</sup> + 6<sup>2</sup>) = √49 = 7 m</div>
+    <div class="eq"><b>u</b><sub>AB</sub> = (−2/7)<b>i</b> + (3/7)<b>j</b> + (6/7)<b>k</b></div>
+    <div class="eq"><b>F</b> = 100 <b>u</b><sub>AB</sub> = −28.6<b>i</b> + 42.9<b>j</b> + 85.7<b>k</b> N</div>
+    <p>如果题目问的是作用在 B 点的力，方向应改为 B→A，即整体取负。</p>
+    <details class="solution">
+      <summary>展开检查</summary>
+      <div class="sol-body">
+        <p>|F| = √(28.6² + 42.9² + 85.7²) ≈ 100 N。分量与坐标差成比例，比例因子是 100/7 ≈ 14.29 N/m。A 点的力指向 B，所以 x 分量为负、y/z 分量为正，符合 Δ 的符号。</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="callout warn">
+  <p><strong>易错点：</strong>① 用 A−B 而不是 B−A；② 单位化时除以分量平方和而不是开方后的长度；③ 把张力写成压力（缆绳不能受压）；④ 3D 中忘记 z 坐标差；⑤ 求“作用在 B 点的力”时没有把方向反过来。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l06">
+
+<p class="lead">点积（dot product）回答两个问题：<strong>两个矢量夹角多大</strong>，以及<strong>一个矢量在某个方向上有多长</strong>。它是后面求“力沿某根杆 / 某条轴的分量”的核心工具。</p>
+
+<h4 id="l06-1" data-toc="点积定义">点积定义 <span class="h4-en">Definition</span></h4>
+
+<p>两个矢量 <b>A</b>、<b>B</b> 的点积定义为它们的大小乘以夹角余弦：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Geometric definition</span>
+    <div class="eq"><b>A</b> · <b>B</b> = AB cos θ</div>
+    <p>θ 是两个矢量<strong>尾对尾</strong>时的夹角，范围 0°–180°。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Result type</span>
+    <div class="eq">scalar <span class="op">,</span> units = (A 的单位)(B 的单位)</div>
+    <p>点积的结果不是矢量，没有方向；例如 N·m 或 N²，取决于两个量。</p>
+  </div>
+</div>
+
+<div class="concept-grid">
+  <div class="concept">
+    <span class="c-tag">Commutative</span>
+    <b>交换律</b>
+    <p><b>A</b> · <b>B</b> = <b>B</b> · <b>A</b>；点积与顺序无关。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Scalar</span>
+    <b>数乘结合</b>
+    <p>a(<b>A</b> · <b>B</b>) = (a<b>A</b>) · <b>B</b> = <b>A</b> · (a<b>B</b>)。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Distributive</span>
+    <b>分配律</b>
+    <p><b>A</b> · (<b>B</b> + <b>D</b>) = <b>A</b> · <b>B</b> + <b>A</b> · <b>D</b>。</p>
+  </div>
+</div>
+
+<h4 id="l06-2" data-toc="Cartesian 计算与夹角">Cartesian 计算与夹角 <span class="h4-en">Cartesian form</span></h4>
+
+<p>坐标单位向量之间：<span class="eq-inline"><b>i</b>·<b>i</b> = <b>j</b>·<b>j</b> = <b>k</b>·<b>k</b> = 1</span>，不同单位向量点积为 0。因此点积就是对应分量相乘再相加：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Cartesian dot product</span>
+    <div class="eq"><b>A</b> · <b>B</b> = A<sub>x</sub>B<sub>x</sub> + A<sub>y</sub>B<sub>y</sub> + A<sub>z</sub>B<sub>z</sub></div>
+    <p>只乘同轴分量；i 与 j、j 与 k 的乘积为 0。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Angle between vectors</span>
+    <div class="eq">cos θ = <span class="frac"><span><b>A</b> · <b>B</b></span><span>AB</span></span></div>
+    <p>先算点积与两个模长，再取 cos<sup>−1</sup>；结果在 0°–180°。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Perpendicular test</span>
+    <div class="eq"><b>A</b> · <b>B</b> = 0 <span class="op">⇔</span> θ = 90° <span class="op">(</span>或其中一个为零矢量<span class="op">)</span></div>
+    <p>这是判断“两力垂直 / 两杆垂直”的快速方法。</p>
+  </div>
+</div>
+
+<h4 id="l06-3" data-toc="投影">投影 <span class="h4-en">Projection</span></h4>
+
+<p>若直线 aa′ 的方向由单位向量 <b>u</b> 给出，则 A 在 aa′ 上的<strong>平行分量大小</strong>为：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Scalar projection</span>
+    <div class="eq">A<sub>∥</sub> = <b>A</b> · <b>u</b> = A cos θ</div>
+    <p>结果可正可负：正表示与 u 同向，负表示反向。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Vector projection</span>
+    <div class="eq"><b>A</b><sub>∥</sub> = (A<sub>∥</sub>) <b>u</b> = (<b>A</b> · <b>u</b>)<b>u</b></div>
+    <p>标量投影乘回单位向量，才得到沿该方向的矢量。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Perpendicular magnitude</span>
+    <div class="eq">A<sub>⊥</sub> = √(A<sup>2</sup> − A<sub>∥</sub><sup>2</sup>) = A sin θ</div>
+    <p>由勾股关系得到；垂直分量大小为非负。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Perpendicular vector</span>
+    <div class="eq"><b>A</b><sub>⊥</sub> = <b>A</b> − <b>A</b><sub>∥</sub></div>
+    <p>先求平行矢量，再从原矢量中减去。</p>
+  </div>
+</div>
+
+<figure class="figure">
+  <svg class="fig-svg" viewBox="0 0 640 300" role="img" aria-label="矢量在指定方向上的投影与垂直分量">
+    <defs>
+      <marker id="m06a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent)"/></marker>
+      <marker id="m06o" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent-2)"/></marker>
+      <marker id="m06t" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="var(--accent-3)"/></marker>
+    </defs>
+    <line x1="70" y1="245" x2="550" y2="245" class="axis thin"/>
+    <text x="558" y="249" class="label">u</text>
+    <line x1="70" y1="245" x2="390" y2="245" class="orange bold" marker-end="url(#m06o)"/>
+    <line x1="70" y1="245" x2="390" y2="80" class="accent bold" marker-end="url(#m06a)"/>
+    <line x1="390" y1="80" x2="390" y2="245" class="teal mid dash" marker-end="url(#m06t)"/>
+    <line x1="112" y1="245" x2="137" y2="218" class="guide"/>
+    <text x="214" y="270" class="label-orange">A<tspan baseline-shift="sub">∥</tspan> = A cos θ</text>
+    <text x="402" y="160" class="label" fill="var(--accent-3)">A<tspan baseline-shift="sub">⊥</tspan> = A sin θ</text>
+    <text x="226" y="118" class="label-accent">A</text>
+    <path d="M 120 245 A 50 50 0 0 0 114 220" class="accent thin" fill="none"/>
+    <text x="130" y="232" class="label-accent">θ</text>
+    <text x="70" y="275" class="label-sm">投影线 aa′</text>
+    <text x="430" y="245" class="label-sm">A · u = A cos θ</text>
+  </svg>
+  <figcaption>平行分量是“影子”的长度；垂直分量是点到投影线的距离。只有 u 是单位向量时，A·u 才直接等于投影长度。</figcaption>
+</figure>
+
+<h4 id="l06-4" data-toc="例题">例题 <span class="h4-en">Worked examples</span></h4>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>两矢量的夹角</b><span class="tag">dot product</span></div>
+  <div class="example-body">
+    <p>A = 2i + 3j − k，B = −i + 4j + 2k。求两矢量夹角。</p>
+    <div class="eq"><b>A</b>·<b>B</b> = (2)(−1) + (3)(4) + (−1)(2) = −2 + 12 − 2 = 8</div>
+    <div class="eq">A = √14 ≈ 3.742 <span class="op">,</span> B = √21 ≈ 4.583</div>
+    <div class="eq">cos θ = 8 / (3.742 × 4.583) ≈ 0.466 <span class="op">⇒</span> θ ≈ 62.2°</div>
+    <details class="solution">
+      <summary>展开检查</summary>
+      <div class="sol-body">
+        <p>分母 √14·√21 = √294 ≈ 17.146；8/17.146 = 0.4666；cos<sup>−1</sup>(0.4666) = 62.2°。点积为正说明夹角小于 90°，与结果一致。</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>分解为平行与垂直分量</b><span class="tag">projection</span></div>
+  <div class="example-body">
+    <p>A = 2i + 3j − k，u = 0.6i + 0.8j。求 A<sub>∥</sub>、A<sub>⊥</sub> 及其大小。</p>
+    <div class="eq">A<sub>∥</sub> = A·u = 2(0.6) + 3(0.8) + (−1)(0) = 1.2 + 2.4 = 3.6</div>
+    <div class="eq"><b>A</b><sub>∥</sub> = 3.6(0.6i + 0.8j) = 2.16i + 2.88j</div>
+    <div class="eq"><b>A</b><sub>⊥</sub> = A − A<sub>∥</sub> = −0.16i + 0.12j − k</div>
+    <div class="eq">A<sub>⊥</sub> = √(14 − 3.6<sup>2</sup>) = √1.04 ≈ 1.02</div>
+    <p>验证 A<sub>∥</sub>·A<sub>⊥</sub> = 2.16(−0.16) + 2.88(0.12) = −0.3456 + 0.3456 = 0，确实垂直。</p>
+  </div>
+</div>
+
+<div class="callout warn">
+  <p><strong>易错点：</strong>① 把点积结果写成矢量；② 投影时忘记 u 必须是单位向量；③ 把标量投影 A·u 当成矢量投影；④ 用 A − A·u 而不是 A − (A·u)u；⑤ 夹角取 cos<sup>−1</sup> 后没有检查 0°–180°。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l07">
+
+<p class="lead">叉积（cross product）产生一个<strong>垂直于原两矢量所在平面</strong>的新矢量。它是下一单元“力矩”的数学引擎：<b>M</b><sub>O</sub> = <b>r</b> × <b>F</b>。</p>
+
+<h4 id="l07-1" data-toc="定义与右手定则">定义与右手定则 <span class="h4-en">Definition &amp; right-hand rule</span></h4>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Cross product</span>
+    <div class="eq"><b>C</b> = <b>A</b> × <b>B</b></div>
+    <p>结果是一个矢量，不是标量。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Magnitude</span>
+    <div class="eq">C = AB sin θ</div>
+    <p>θ 是两矢量尾对尾夹角；sin θ 保证平行矢量叉积为零。</p>
+  </div>
+  <div class="formula wide">
+    <span class="f-label">Direction</span>
+    <div class="eq"><b>C</b> = (AB sin θ) <b>u</b><sub>C</sub></div>
+    <p>C 垂直于 A、B 所在平面，指向由右手定则确定：四指从 A 弯向 B，拇指指向 C。</p>
+  </div>
+</div>
+
+<figure class="figure">
+  <svg class="fig-svg" viewBox="0 0 640 300" role="img" aria-label="叉积的右手定则和三维方向">
+    <defs>
+      <marker id="m07a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent)"/></marker>
+      <marker id="m07o" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent-2)"/></marker>
+      <marker id="m07t" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent-3)"/></marker>
+    </defs>
+    <line x1="110" y1="235" x2="330" y2="235" class="axis thin"/>
+    <line x1="110" y1="235" x2="110" y2="55" class="axis thin"/>
+    <line x1="110" y1="235" x2="38" y2="170" class="axis thin"/>
+    <text x="338" y="239" class="label">x</text>
+    <text x="102" y="46" class="label">z</text>
+    <text x="26" y="162" class="label">y</text>
+    <line x1="110" y1="235" x2="280" y2="235" class="accent bold" marker-end="url(#m07a)"/>
+    <line x1="110" y1="235" x2="205" y2="138" class="orange bold" marker-end="url(#m07o)"/>
+    <line x1="110" y1="235" x2="110" y2="92" class="teal bold" marker-end="url(#m07t)"/>
+    <text x="258" y="256" class="label-accent">A</text>
+    <text x="196" y="127" class="label-orange">B</text>
+    <text x="120" y="108" class="label" fill="var(--accent-3)">C = A × B</text>
+    <path d="M 158 210 C 190 190, 208 178, 218 162" class="guide" fill="none"/>
+    <path d="M 214 168 L 220 160 L 210 158" class="ink thin" fill="none"/>
+    <text x="160" y="232" class="label-sm">θ</text>
+    <path d="M 110 235 A 56 56 0 0 1 155 214" class="accent thin" fill="none"/>
+    <text x="390" y="94" class="label-sm">|C| = AB sin θ</text>
+    <text x="390" y="116" class="label-sm">方向 ⊥ A、B</text>
+    <text x="390" y="138" class="label-sm">右手：A → B，拇指 C</text>
+    <text x="390" y="172" class="label-sm">A × B = −(B × A)</text>
+  </svg>
+  <figcaption>叉积的方向不是“A 与 B 的角平分线”，而是垂直于两者所在平面。交换顺序会得到相反方向。</figcaption>
+</figure>
+
+<h4 id="l07-2" data-toc="运算律与单位向量">运算律与单位向量 <span class="h4-en">Laws &amp; unit vectors</span></h4>
+
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Law</th><th>Expression</th><th>注意</th></tr></thead>
+    <tbody>
+      <tr><td>反交换律</td><td><b>A</b> × <b>B</b> = −(<b>B</b> × <b>A</b>)</td><td>顺序不能换，换序变号。</td></tr>
+      <tr><td>数乘</td><td>a(<b>A</b> × <b>B</b>) = (a<b>A</b>) × <b>B</b> = <b>A</b> × (a<b>B</b>)</td><td>标量可以自由进出。</td></tr>
+      <tr><td>分配律</td><td><b>A</b> × (<b>B</b> + <b>D</b>) = <b>A</b> × <b>B</b> + <b>A</b> × <b>D</b></td><td>与普通代数类似。</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<p>单位向量的叉积按“循环顺序”记忆：</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Positive cycle</span>
+    <div class="eq"><b>i</b>×<b>j</b>=<b>k</b> <span class="op">,</span> <b>j</b>×<b>k</b>=<b>i</b> <span class="op">,</span> <b>k</b>×<b>i</b>=<b>j</b></div>
+    <p>顺时针读 i→j→k 为正。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Reverse / same</span>
+    <div class="eq"><b>j</b>×<b>i</b>=−<b>k</b> <span class="op">,</span> <b>i</b>×<b>i</b>=<b>0</b></div>
+    <p>反序变号；同向量叉积为零。</p>
+  </div>
+</div>
+
+<h4 id="l07-3" data-toc="行列式计算">行列式计算 <span class="h4-en">Determinant form</span></h4>
+
+<p>把 i、j、k 放在第一行，A、B 的分量放在后两行，按第一行展开：</p>
+
+<div class="formula wide">
+  <span class="f-label">Cross product determinant</span>
+  <div class="eq"><b>A</b> × <b>B</b> = <span style="display:inline-grid;grid-template-columns:repeat(3,auto);gap:.12em .55em;border-left:1px solid currentColor;border-right:1px solid currentColor;padding:.18em .55em;font-size:.78em;text-align:center;vertical-align:middle;"><span><b>i</b></span><span><b>j</b></span><span><b>k</b></span><span>A<sub>x</sub></span><span>A<sub>y</sub></span><span>A<sub>z</sub></span><span>B<sub>x</sub></span><span>B<sub>y</sub></span><span>B<sub>z</sub></span></span></div>
+  <div class="eq">= (A<sub>y</sub>B<sub>z</sub> − A<sub>z</sub>B<sub>y</sub>)<b>i</b> − (A<sub>x</sub>B<sub>z</sub> − A<sub>z</sub>B<sub>x</sub>)<b>j</b> + (A<sub>x</sub>B<sub>y</sub> − A<sub>y</sub>B<sub>x</sub>)<b>k</b></div>
+  <p>中间项是<strong>减号</strong>，这是最常见的失分点。也可以直接展开 3×3 行列式。</p>
+</div>
+
+<h4 id="l07-4" data-toc="例题">例题 <span class="h4-en">Worked example</span></h4>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>计算 A × B</b><span class="tag">determinant</span></div>
+  <div class="example-body">
+    <p>A = 2i + j，B = 3j + 4k。求 A × B 及其大小。</p>
+    <div class="eq"><b>A</b> × <b>B</b> = (1·4 − 0·3)<b>i</b> − (2·4 − 0·0)<b>j</b> + (2·3 − 1·0)<b>k</b></div>
+    <div class="eq">= 4<b>i</b> − 8<b>j</b> + 6<b>k</b></div>
+    <div class="eq">|A × B| = √(4<sup>2</sup> + (−8)<sup>2</sup> + 6<sup>2</sup>) = √116 ≈ 10.8</div>
+    <p>验证：A·(A×B) = 2(4) + 1(−8) + 0(6) = 0；B·(A×B) = 0 + 3(−8) + 4(6) = 0。结果确实同时垂直于 A、B。</p>
+    <details class="solution">
+      <summary>展开行列式</summary>
+      <div class="sol-body">
+        <p>|i j k; 2 1 0; 0 3 4| = i(1·4 − 0·3) − j(2·4 − 0·0) + k(2·3 − 1·0) = 4i − 8j + 6k。大小 √(16+64+36) = √116 = 10.77。</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="callout exam">
+  <p><strong>与下一单元的联系：</strong>力矩 <b>M</b><sub>O</sub> = <b>r</b> × <b>F</b>。r 是从矩心指向力作用点的位置矢量，F 是力；叉积的模就是 Fd，方向由右手定则给出转动轴。把这一讲的 determinant 练熟，第 8 讲会轻松很多。</p>
+</div>
+
+<div class="callout warn">
+  <p><strong>易错点：</strong>① 把叉积当点积，得到标量；② 交换 A、B 顺序不变号；③ 中间 j 项漏掉负号；④ 用 cos 而不是 sin；⑤ 右手定则方向判断反了；⑥ 行列式展开时把 i、j、k 行与分量行写错位置。</p>
+</div>
+
+</article>
+
+<div class="unit-recap">
+  <h3>Unit 01 · 小结</h3>
+  <p>这一单元建立了三套语言：<strong>矢量</strong>（大小 + 方向 + 分量）、<strong>点积</strong>（投影与夹角）、<strong>叉积</strong>（垂直方向与力矩的数学准备）。下一单元会先用叉积定义力矩，再把平衡条件写成可解的方程；再下一单元开始回答“如何画对 FBD”。如果现在只觉得公式多，先抓住一条主线：任何力都可以写成 Cartesian vector，任何转动效应都可以写成 r × F。</p>
+</div>
+

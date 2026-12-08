@@ -1,0 +1,254 @@
+<article class="lecture" id="l12">
+
+<p class="lead">FBD（free-body diagram）是把真实结构翻译成平衡方程的第一步。画错 FBD，后面方程再漂亮也没有意义。这一讲先解决“<strong>到底有哪些力、每个支座给几个未知量</strong>”。</p>
+
+<h4 id="l12-1" data-toc="FBD 是什么">FBD 是什么 <span class="h4-en">Why isolate?</span></h4>
+
+<p>平衡方程只对“被隔离出来的物体”成立。FBD 就是把研究对象从支座、连接和周围物体中<strong>切出来</strong>，只画作用在它上面的外力：所有已知荷载、自重、支座反力、连接反力，以及必要的尺寸。</p>
+
+<div class="concept-grid">
+  <div class="concept">
+    <span class="c-tag">Known</span>
+    <b>已知力</b>
+    <p>按真实方向、真实大小画出，标清数值和单位。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Unknown</span>
+    <b>未知反力</b>
+    <p>用字母表示；方向可先假设，解出负号再翻向。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Geometry</span>
+    <b>尺寸</b>
+    <p>力臂、角度、距离必须标在图上，否则无法列矩方程。</p>
+  </div>
+</div>
+
+<h4 id="l12-2" data-toc="六步画法">六步画法 <span class="h4-en">Procedure</span></h4>
+
+<ol class="steps">
+  <li><strong>隔离：</strong>画出研究对象的外轮廓，连同它“被切掉”的支座 / 连接一起移走。</li>
+  <li><strong>坐标：</strong>建立 x–y（或 x–y–z）坐标，标出正方向。</li>
+  <li><strong>外力：</strong>画上所有外荷载、couple moment、自重，以及支座 / 连接反力。</li>
+  <li><strong>已知量：</strong>标出大小、方向、单位；分布荷载用合力或保留分布形式。</li>
+  <li><strong>未知量：</strong>用 A<sub>x</sub>、A<sub>y</sub>、N<sub>B</sub>、T 等字母标注，必要时先假设方向。</li>
+  <li><strong>尺寸：</strong>标出力臂、角度和关键距离；检查是否有遗漏的力或多余的内部力。</li>
+</ol>
+
+<h4 id="l12-3" data-toc="支座反力">常见支座反力 <span class="h4-en">Support reactions</span></h4>
+
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Support</th><th>未知量</th><th>反力形式</th><th>方向 / 要点</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Cable / wire</strong></td><td>1</td><td>T（张力）</td><td>沿缆绳、<strong>背离</strong>被拉物体；只能受拉。</td></tr>
+      <tr><td><strong>Spring</strong></td><td>1</td><td>F = ks</td><td>沿弹簧轴线；拉伸 / 压缩都可，方向看变形。</td></tr>
+      <tr><td><strong>Smooth surface / roller / rocker</strong></td><td>1</td><td>法向力 N</td><td>垂直于接触面；滚轮看“支撑面”，不看销轴。</td></tr>
+      <tr><td><strong>Pin / hinge</strong></td><td>2</td><td>A<sub>x</sub>、A<sub>y</sub></td><td>阻止两个方向的平移，不阻止转动。</td></tr>
+      <tr><td><strong>2-D fixed support</strong></td><td>3</td><td>A<sub>x</sub>、A<sub>y</sub>、M<sub>A</sub></td><td>同时阻止平移与转动。</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="callout tip">
+  <p><strong>两条判断规则：</strong>支座阻止哪个方向的平移，就产生哪个方向的反力；支座阻止转动，就产生 couple moment。不要把“销轴连接”误当成“固定端”——销轴允许转动，所以没有反力偶。</p>
+</div>
+
+<h4 id="l12-4" data-toc="重量与重心">重量与重心 <span class="h4-en">Weight &amp; centre of gravity</span></h4>
+
+<p>重力作用在物体的 <strong>centre of gravity</strong>。若题目给出重心位置，就按给定位置画 W；若物体是 uniform（均匀）的，就作用在几何中心。对均质细杆，W 在杆中点；对均质矩形板，W 在两条对称轴交点。不要把 W 画在支座或端点，除非题目明确。</p>
+
+<figure class="figure">
+  <svg class="fig-svg" viewBox="0 0 640 320" role="img" aria-label="简支梁的受力图：铰支座、滚轮支座与集中荷载">
+    <defs>
+      <marker id="m12a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent)"/></marker>
+      <marker id="m12o" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent-2)"/></marker>
+      <marker id="m12t" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent-3)"/></marker>
+    </defs>
+    <text x="48" y="28" class="label-sm">REAL BEAM</text>
+    <line x1="90" y1="120" x2="520" y2="120" class="ink bold"/>
+    <polygon points="90,120 75,145 105,145" class="accent-fill"/>
+    <circle cx="520" cy="132" r="12" class="orange" fill="none" stroke-width="1.6"/>
+    <line x1="492" y1="145" x2="548" y2="145" class="ink thin"/>
+    <line x1="300" y1="60" x2="300" y2="112" class="orange bold" marker-end="url(#m12o)"/>
+    <text x="308" y="76" class="label-orange">P</text>
+    <text x="74" y="164" class="label-accent">A (pin)</text>
+    <text x="488" y="166" class="label-orange">B (roller)</text>
+
+    <line x1="48" y1="196" x2="592" y2="196" class="grid"/>
+    <text x="48" y="222" class="label-sm">FREE-BODY DIAGRAM</text>
+    <line x1="110" y1="286" x2="500" y2="286" class="ink bold"/>
+    <line x1="110" y1="286" x2="110" y2="238" class="accent mid" marker-end="url(#m12a)"/>
+    <line x1="110" y1="286" x2="162" y2="286" class="accent mid" marker-end="url(#m12a)"/>
+    <line x1="500" y1="286" x2="500" y2="238" class="orange mid" marker-end="url(#m12o)"/>
+    <text x="76" y="226" class="label-accent">A_y</text>
+    <text x="164" y="303" class="label-accent">A_x</text>
+    <text x="510" y="226" class="label-orange">N_B</text>
+    <line x1="300" y1="226" x2="300" y2="278" class="teal bold" marker-end="url(#m12t)"/>
+    <text x="308" y="238" class="label" fill="var(--accent-3)">P</text>
+    <text x="110" y="310" class="label-sm">pin → 2 unknowns</text>
+    <text x="380" y="310" class="label-sm">roller → 1 unknown</text>
+  </svg>
+  <figcaption>左：真实简支梁；右：FBD。销支座的 A<sub>x</sub>、A<sub>y</sub> 与滚轮支座的 N<sub>B</sub> 是三个未知量，正好对应 2D 刚体的三个平衡方程。</figcaption>
+</figure>
+
+<h4 id="l12-5" data-toc="易错点">易错点 <span class="h4-en">Common mistakes</span></h4>
+
+<div class="callout warn">
+  <p>① 把内部力（例如整体结构中两杆之间的销力）画到整体 FBD 上；② 缆绳画成压力；③ 滚轮反力方向画成沿杆，而不是垂直支撑面；④ 固定端只画两个力、漏掉反力偶；⑤ 忘记自重或把 W 画在错误位置；⑥ 不标尺寸，导致力矩无法计算；⑦ 把“未知力方向”当成已知，解出负号后不解释。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l13">
+
+<p class="lead">有些构件根本不需要求销反力：如果它只在两点受力、且没有力偶，那么两端力的方向一定沿两点连线。识别 <strong>two-force member</strong> 能一步消掉两个未知量，是 FBD 分析中最大的“捷径”。</p>
+
+<h4 id="l13-1" data-toc="二力构件">二力构件 <span class="h4-en">Two-force members</span></h4>
+
+<p>二力构件满足：只在两个点受力、没有 couple moment、重量可忽略（或重力作用线也通过这两点）。平衡要求两个力<strong>等大、反向、共线</strong>，因此它们的作用线就是连接两受力点的直线。</p>
+
+<div class="formula-grid">
+  <div class="formula">
+    <span class="f-label">Condition</span>
+    <div class="eq"><b>F</b><sub>A</sub> = −<b>F</b><sub>B</sub> <span class="op">,</span> line = AB</div>
+    <p>方向沿 AB；大小未知，但只有一个未知量。</p>
+  </div>
+  <div class="formula">
+    <span class="f-label">Tension / compression</span>
+    <div class="eq">T &gt; 0 <span class="op">(</span>拉<span class="op">)</span> <span class="op">/</span> C &gt; 0 <span class="op">(</span>压<span class="op">)</span></div>
+    <p>先假设受拉，解出负值就说明受压；方向沿 AB 翻转。</p>
+  </div>
+</div>
+
+<figure class="figure">
+  <svg class="fig-svg" viewBox="0 0 640 280" role="img" aria-label="二力构件：两端力沿两点连线">
+    <defs>
+      <marker id="m13a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent)"/></marker>
+      <marker id="m13o" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--accent-2)"/></marker>
+    </defs>
+    <path d="M 140 210 C 210 80, 390 80, 480 180" class="ink bold" fill="none"/>
+    <circle cx="140" cy="210" r="5" class="accent-fill"/>
+    <circle cx="480" cy="180" r="5" class="accent-fill"/>
+    <text x="118" y="234" class="label-accent">A</text>
+    <text x="488" y="174" class="label-accent">B</text>
+    <line x1="140" y1="210" x2="480" y2="180" class="guide"/>
+    <line x1="140" y1="210" x2="86" y2="216" class="orange bold" marker-end="url(#m13o)"/>
+    <line x1="480" y1="180" x2="534" y2="174" class="orange bold" marker-end="url(#m13o)"/>
+    <text x="64" y="238" class="label-orange">F</text>
+    <text x="536" y="164" class="label-orange">F</text>
+    <text x="232" y="170" class="label-sm">作用线 AB</text>
+    <text x="232" y="188" class="label-sm">无论杆的形状如何</text>
+  </svg>
+  <figcaption>二力杆不要求“直”。关键是两个受力点 A、B 与两端力共线；形状只影响几何，不影响力线方向。</figcaption>
+</figure>
+
+<h4 id="l13-2" data-toc="三力构件">三力构件 <span class="h4-en">Three-force members</span></h4>
+
+<p>若一个物体只受三个力、没有 couple moment，且处于平衡，那么这三个力的作用线必须<strong>汇交于一点</strong>，或者<strong>互相平行</strong>。这条规律可以用于：</p>
+
+<ul>
+  <li>已知两个力的方向，求第三个力的方向（三线汇交）；</li>
+  <li>判断某个反力应该指向哪里；</li>
+  <li>检查 FBD 是否合理：如果三力既不汇交也不平行，物体不可能平衡。</li>
+</ul>
+
+<div class="callout tip">
+  <p><strong>识别顺序：</strong>先扫一遍结构，找“两端铰接、中间无荷载”的杆件——它们通常是 two-force members。斜撑、短链、拉杆、桁架杆多半属于这一类。把它们画成沿杆方向的单力，未知量立刻从 2 个降为 1 个。</p>
+</div>
+
+<h4 id="l13-3" data-toc="典型 FBD 练习">典型 FBD 练习 <span class="h4-en">Typical examples</span></h4>
+
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>结构</th><th>关键判断</th><th>FBD 要点</th></tr></thead>
+    <tbody>
+      <tr><td>梁 + 销支座 A + 跨过滑轮的缆绳</td><td>缆绳张力处处相等</td><td>销 A 两个分量；缆绳沿绳方向拉；梁自重在中点。</td></tr>
+      <tr><td>均质杆靠在光滑墙 / 地面</td><td>接触点法向反力</td><td>A、B、C 处各一个垂直于接触面的 N；W 在 G。</td></tr>
+      <tr><td>jib crane AB，BC 为撑杆</td><td>BC 两端铰接、无中间荷载 → 二力杆</td><td>BC 的力沿 BC；A 为销，两个分量；AB 自重。</td></tr>
+      <tr><td>member ABC：光滑套环 A、滚轮 B、短链 CD</td><td>套环 / 滚轮 / 短链各 1 个未知量</td><td>套环反力垂直于导杆；滚轮垂直于支撑面；短链沿 CD。</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h4 id="l13-4" data-toc="易错点">易错点 <span class="h4-en">Common mistakes</span></h4>
+
+<div class="callout warn">
+  <p>① 把二力杆的力画成沿杆的“形状方向”，而不是两点连线；② 二力杆有自重却仍按二力杆处理；③ 把三力构件的三个力随便画，不检查汇交 / 平行；④ 把短链当成刚杆（短链只能沿链方向受拉）；⑤ 把滚轮反力画成竖直，即使支撑面是斜的；⑥ 忘记“先识别二力杆，再画整体 FBD”的顺序。</p>
+</div>
+
+</article>
+
+<article class="lecture" id="l14">
+
+<p class="lead">多杆结构的难点不是方程，而是“<strong>把哪一部分切出来</strong>”。整体 FBD 看不到销连接内力；拆开单杆后，这些内力才变成外力，并且必须成对出现。</p>
+
+<h4 id="l14-1" data-toc="整体与分离体">整体与分离体 <span class="h4-en">Whole vs members</span></h4>
+
+<p>画整个结构的 FBD 时，各构件之间的连接力是<strong>内部力</strong>，不出现在图上；只画外部支座反力和外荷载。若把结构拆成单个构件，连接处（销、铰、短链）的力就变成<strong>外部力</strong>，必须画在切口两侧。</p>
+
+<div class="concept-grid">
+  <div class="concept">
+    <span class="c-tag">Whole</span>
+    <b>整体 FBD</b>
+    <p>适合先求外部支座反力；内部销力不出现，未知量少。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Part</span>
+    <b>部分 / 单杆 FBD</b>
+    <p>适合求内部连接力或某根杆的受力；销力变成外力。</p>
+  </div>
+  <div class="concept">
+    <span class="c-tag">Third law</span>
+    <b>成对出现</b>
+    <p>同一销对两侧杆的力等大、反向；方向不能同时画成“都向外”。</p>
+  </div>
+</div>
+
+<h4 id="l14-2" data-toc="拆解流程">拆解流程 <span class="h4-en">Procedure</span></h4>
+
+<ol class="steps">
+  <li><strong>先找二力杆：</strong>两端铰接、无中间荷载的杆，力沿两端连线，只有一个未知量。</li>
+  <li><strong>画整体 FBD（可选）：</strong>求外部反力，或判断整体是否静定。</li>
+  <li><strong>选择分离体：</strong>优先选“未知量最少、能直接求目标”的部分；不一定要把每根杆都拆开。</li>
+  <li><strong>画连接力：</strong>销连接通常用两个分量；二力杆用沿杆的单个力；短链沿链方向受拉。</li>
+  <li><strong>配对检查：</strong>同一连接在两侧的力必须等大反向；整体 FBD 中不应出现这些内力。</li>
+  <li><strong>列方程：</strong>每个分离体最多 3 个 2D 方程；注意不同分离体使用同一坐标系。</li>
+</ol>
+
+<h4 id="l14-3" data-toc="销连接与整体结构">销连接与整体结构 <span class="h4-en">Pins &amp; frames</span></h4>
+
+<p>销连接把两个构件连在一起，允许相对转动，但阻止相对平移。对销本身画 FBD 时，它受到两侧构件对销的力；对构件画 FBD 时，销对构件的力就是连接力。考试中通常不需要单独画销，除非题目明确要求。</p>
+
+<div class="callout tip">
+  <p><strong>拆哪一部分？</strong>如果目标是 A 处反力，先画整体 FBD；如果目标是某根二力杆的内力，直接取包含该杆的节点或单杆；如果结构有“主杆 + 撑杆”，通常先画主杆，撑杆用沿杆的单力替代。</p>
+</div>
+
+<h4 id="l14-4" data-toc="例题与易错点">例题与易错点 <span class="h4-en">Worked example</span></h4>
+
+<div class="example">
+  <div class="example-head"><span>Example</span><b>画整个框架与每根杆的 FBD</b><span class="tag">frame</span></div>
+  <div class="example-body">
+    <p>一个框架由竖杆 AB 与横杆 BC 在 B 处销接，A 为固定端，C 端受竖向荷载 P；另有一根短链 CD 连接 C 与地面。要求分别画整个框架、AB、BC 的 FBD。</p>
+    <p><strong>整体：</strong>A 处固定端有 A<sub>x</sub>、A<sub>y</sub>、M<sub>A</sub>；C 处短链受拉，力沿 CD；外荷载 P。B 处销力是内力，不画。</p>
+    <p><strong>AB：</strong>A 处三个反力；B 处两个销分量 B<sub>x</sub>、B<sub>y</sub>（方向先假设）。</p>
+    <p><strong>BC：</strong>B 处两个销分量与 AB 上的 B<sub>x</sub>、B<sub>y</sub> <strong>等大反向</strong>；C 处短链力沿 CD；P 在 C 端。</p>
+    <details class="solution">
+      <summary>为什么不能在三张图上都画“B 点力向右”？</summary>
+      <div class="sol-body">
+        <p>因为 AB 与 BC 在 B 处相互作用的力必须满足 Newton 第三定律。若 AB 受到 BC 给它的力向右，那么 BC 受到 AB 给它的力必须向左。两张单杆 FBD 上的 B 点力方向相反，大小相等。</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="callout warn">
+  <p><strong>易错点：</strong>① 整体 FBD 上画了 B 处销力（应作为内力消失）；② 单杆 FBD 上两侧销力方向画成相同；③ 漏掉短链 / 撑杆；④ 把二力杆拆开后又在节点上重复画它的力；⑤ 不同分离体使用不同的正方向，代入时符号混乱；⑥ 忘记固定端反力偶。</p>
+</div>
+
+</article>
+
+<div class="unit-recap">
+  <h3>Unit 03 · 小结</h3>
+  <p>FBD 的质量决定后面 80% 的正确率。记住三层过滤：<strong>先支座</strong>（每个支座给几个未知量）、<strong>再构件</strong>（有没有二力 / 三力构件）、<strong>后整体</strong>（整体与分离体的内力 / 外力切换）。下一单元将把这些图变成方程，练 2D / 3D 粒子与刚体的完整求解流程。</p>
+</div>
