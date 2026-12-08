@@ -1,0 +1,102 @@
+{
+  "l01": {
+    "number": 1,
+    "count": 23,
+    "pattern": "assets/slides/l01-{n:02d}.webp"
+  },
+  "l02": {
+    "number": 2,
+    "count": 32,
+    "pattern": "assets/slides/l02-{n:02d}.webp"
+  },
+  "l03": {
+    "number": 3,
+    "count": 28,
+    "pattern": "assets/slides/l03-{n:02d}.webp"
+  },
+  "l04": {
+    "number": 4,
+    "count": 25,
+    "pattern": "assets/slides/l04-{n:02d}.webp"
+  },
+  "l05": {
+    "number": 5,
+    "count": 23,
+    "pattern": "assets/slides/l05-{n:02d}.webp"
+  },
+  "l06": {
+    "number": 6,
+    "count": 17,
+    "pattern": "assets/slides/l06-{n:02d}.webp"
+  },
+  "l07": {
+    "number": 7,
+    "count": 17,
+    "pattern": "assets/slides/l07-{n:02d}.webp"
+  },
+  "l08": {
+    "number": 8,
+    "count": 22,
+    "pattern": "assets/slides/l08-{n:02d}.webp"
+  },
+  "l09": {
+    "number": 9,
+    "count": 17,
+    "pattern": "assets/slides/l09-{n:02d}.webp"
+  },
+  "l10": {
+    "number": 10,
+    "count": 14,
+    "pattern": "assets/slides/l10-{n:02d}.webp"
+  },
+  "l11": {
+    "number": 11,
+    "count": 25,
+    "pattern": "assets/slides/l11-{n:02d}.webp"
+  },
+  "l12": {
+    "number": 12,
+    "count": 29,
+    "pattern": "assets/slides/l12-{n:02d}.webp"
+  },
+  "l13": {
+    "number": 13,
+    "count": 16,
+    "pattern": "assets/slides/l13-{n:02d}.webp"
+  },
+  "l14": {
+    "number": 14,
+    "count": 12,
+    "pattern": "assets/slides/l14-{n:02d}.webp"
+  },
+  "l15": {
+    "number": 15,
+    "count": 12,
+    "pattern": "assets/slides/l15-{n:02d}.webp"
+  },
+  "l16": {
+    "number": 16,
+    "count": 7,
+    "pattern": "assets/slides/l16-{n:02d}.webp"
+  },
+  "l17": {
+    "number": 17,
+    "count": 9,
+    "pattern": "assets/slides/l17-{n:02d}.webp"
+  },
+  "l18": {
+    "number": 18,
+    "count": 16,
+    "pattern": "assets/slides/l18-{n:02d}.webp"
+  },
+  "l19": {
+    "number": 19,
+    "count": 10,
+    "pattern": "assets/slides/l19-{n:02d}.webp"
+  },
+  "l20": {
+    "number": 20,
+    "count": 13,
+    "pattern": "assets/slides/l20-{n:02d}.webp"
+  }
+}
